@@ -5,6 +5,11 @@ annotations; the segmentation benchmark is complete.** This review does not
 claim that no suitable dataset exists anywhere. It records the primary sources
 checked and why they do not yet close the project's specified gates.
 
+Following the user's request for assistant judgment, a
+[provisional visual review](m1-assistant-review.md) now supplies three development
+annotations. Those can inform a prototype but do not establish independent
+barber validation. The original acceptance gates below are still unresolved.
+
 | Source | Established by its authors | Missing for this project's M1 |
 | --- | --- | --- |
 | [Figaro1k](https://www.michelesvanera.org/figaro-1k/) | Hair masks and seven broad texture/style categories; used in our local research benchmark | Verified low-fade class, fade transition regions, blend-quality labels, independent-person grouping |
