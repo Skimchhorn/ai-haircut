@@ -1,95 +1,82 @@
 # Solo roadmap
 
-**One human owner.** The earlier four-developer hackathon plan is retired.
-Build sequential vertical slices; optional agents assist bounded tasks, not
-parallel product tracks. Milestone gates matter more than calendar dates.
+**One human owner.** Build in small, reviewable stages. Each milestone has a
+clear result and a stop/adjust decision. Dates are estimates, not commitments.
 
-A **10–12 active-week** planning frame is reasonable to investigate, but weekly
-availability and participant recruitment are unknown. Stretch the schedule if
-needed. No fixed deadlines are implied. Keep optional generation behind the
-camera experience and core CV evidence.
+The product target is four guided fade styles: low taper, low fade, mid fade,
+and high fade. They are candidates to validate, not current model capabilities.
+The engineering order starts with a computer vision feasibility check so we do
+not build previews for styles the camera cannot support.
 
 ## Milestones and acceptance gates
 
 | ID | Scope | Dependency | Acceptance evidence | Fallback / stopping rule |
 | --- | --- | --- | --- | --- |
-| **M0 — Repository and contracts** | Product scope, research, types, synthetic policy/geometry, CI, backlog | None | Fresh checkout passes `npm ci`, `npm run check`, `npm run demo`; implementation claims match files | Documentation and mock foundation are labeled; no live capability claimed |
-| **M1 — A useful mirror** | Local webcam first; phone pairing; live video; orientation; snapshot pane; stop/disconnect states | M0 | Ten repeat pairings on each of two declared device/browser pairs; trial outcomes and time-to-video logged; reject expired/unapproved joins; camera stops on exit | Keep local webcam demo if mobile transport is delayed; report unsupported pairs |
-| **M2 — Perception baseline** | One licensed supported-view model, worker/sampler, overlay transforms, live freshness monitoring | M1 | Versioned replay; trace frame → observation → render; no overlay on lost/stale/wrong-epoch inputs; three five-minute runs with latency percentiles; annotate face vs head output correctly | Plain mirror; manual reference in separate frozen pane for unsupported rear view |
-| **M3 — Evaluation dataset** | Consent, annotation rubric, participant-disjoint splits, baseline per-view error report | M2 | Pilot manifest and deterministic split checks; labeled failure gallery; report actual sample size; keep final test untouched | Smaller exploratory pilot with narrower claims; no training if data is insufficient |
-| **M4 — One CV/ML contribution** | Compare score-only vs temporal validity gating; optional learned gate if supported | M3 | Predeclared correctness/coverage; threshold curves, per-subject results, ablation, failure cases; freeze candidate before final test | Publish a negative result; do not replace evidence with an unrelated flashy feature |
-| **M5 — Usability and performance** | Observed setup/inspection tasks; fix highest-impact friction; one profiling-led optimization if justified | M2, M4 for improved perception claims | At least five exploratory users, aiming for eight-person comparison; clear failure-state recognition; before/after task evidence and measured performance trade-off | Remove confusing overlay; useful plain mirror remains valid outcome |
-| **M6 — Portfolio release** | Clean setup, evaluation report, short demo, architecture walkthrough, resume evidence | M1–M5 | A clean machine can reproduce synthetic checks and documented benchmark; demo shows a failure/recovery case; final test results linked to commit/model/config | Ship scoped limitations and reproducible negatives; no fabricated benchmark |
-| **M7 — Optional hairstyle preview** | Curated references, optional provider generation, supported-template association, deletion path | M1; defer if M3–M6 need the time | Mirror remains usable without generation; consent before upload; unsupported style never enables guidance; errors/retention documented | Curated references or remove the feature |
+| **M0 — Foundation** | Product/research baseline, shared contracts, synthetic policy/geometry, CI | None | Clean install, typecheck, tests, synthetic demo pass | No live capability claimed; **complete** |
+| **M1 — Vision feasibility** | Test hair/head perception on one candidate fade and one back view | M0 | Record model/data licenses; inspect masks and failure cases under declared conditions; decide whether the view is viable | Narrow the view/task or change model; do not claim fade assessment from a hair mask |
+| **M2 — Live camera mirror** | Phone-to-laptop/tablet video, pairing, view selection, orientation, stop/recovery | M1 | Repeated pairings on declared device/browser pairs; reliable start/stop; tested back/left/right view selection | Keep a local webcam path and list unsupported combinations |
+| **M3 — Four personalized previews** | Opt-in photo input; generate and select one preview for each supported fade | M1 | Four named preview outputs; selection maps to a stable style ID; upload destination and retention are clear | Keep preview generation out until provider quality/privacy terms are acceptable |
+| **M4 — First guidance slice** | One style, one view, hair-region and fade-zone comparison | M1, M2, M3 | Expert-labeled examples; report zone error and uncertainty; show a descriptive highlight only when it passes the agreed check | Keep plain live video; show no cut instruction when evidence is weak |
+| **M5 — Four-style guidance** | Extend the first slice to low taper, low, mid, and high fade across supported back/side views | M4 | Per-style/per-view validation; held-out people; written failure gallery; directional hints reviewed before activation | Retain only the style/view combinations that pass; unsupported combinations remain unavailable |
+| **M6 — Human evaluation** | Test setup and guidance usability; measure errors, recovery, and performance | M5 | Predeclared protocol, consented participants, independent review, before/after evidence, and all failures reported | Reduce claims or guidance detail; do not treat user confidence as correctness |
+| **M7 — Reproducible release** | Clean setup, final report, short demo, architecture walkthrough | M0–M6 | Another person can reproduce checks and review the four-style evidence and limits | Publish a scoped result, including negative findings; no unsupported accuracy claims |
 
-M0 is the current deliverable. M1–M7 are planned. Completion of M0 is not
-completion of the application. GitHub milestones mirror these gates.
+M0 is complete. M1–M7 are planned. A milestone is complete only when its
+acceptance evidence exists; a generated preview or passing synthetic test alone
+does not prove real haircut guidance.
 
-## Suggested sequence
+## Computer-vision sub-milestones
 
-| Active weeks, adjustable | Focus | Concrete artifact |
-| --- | --- | --- |
-| 1–2 | M1: get useful video working before adding a model | Short phone-to-display demo and pairing trace |
-| 3–4 | M2: instrument a supported-view baseline | Replay fixture, transforms, supported-view statement, timing report |
-| 5–6 | M3: collect/label a small pilot and freeze protocol | Manifest, split checks, first error analysis |
-| 7–8 | M4: answer one empirical question | Baselines, ablations, selective-error/coverage curves |
-| 9–10 | M5: user evidence and targeted optimization | Usability findings, change log, measured trade-offs |
-| 11–12 | M6: reproducibility and internship applications | Two-minute demo, technical walkthrough, final report |
+The CV work is deliberately gated. Use an existing model first; train or
+fine-tune only if its measured results leave a specific gap. Do not treat passing
+hair segmentation as proof that the system can judge a fade.
 
-M7 has no committed week. For an earlier application deadline, finish M1/M2 and
-publish honest preliminary evidence; continue the study afterwards.
+| Step | Work | Evidence to move on | If it fails |
+| --- | --- | --- | --- |
+| **M1a — Define the test** | Choose one candidate style and one back view; use its draft style profile, then have a barber define how to mark hair and fade regions | A barber-reviewed annotation guide and fixed test protocol | Narrow the question before collecting examples |
+| **M1b — Test hair finding** | Run an existing, license-checked model on consented rear-view examples | Masks and failure examples across declared lighting and hair conditions | Try a suitable alternative or stop the rear-view approach |
+| **M1c — Define one fade target** | With an experienced cutter, confirm the style profile's visible transition and mark it in the selected view | Reviewed labels with disagreements and ambiguous cases recorded | Revise the definition; do not force unclear labels |
+| **M1d — Measure a baseline** | Compare a simple profile/rule or existing model against the labels on people held out from tuning | Per-person and per-condition errors, plus uncertainty/abstention results | Improve the data or narrow the supported conditions; fine-tune only for a measured gap |
+| **M1e — Decide feasibility** | Review the results before building the rest of the feature | A written go, narrow, or stop decision for this style/view | Keep it unavailable if the evidence is weak |
+| **M4a — Show one cautious hint** | For a style/view that passed M1, show “check this area” only when the result is confident | Held-out results meet thresholds set before final testing; uncertain cases hide the hint | Keep the plain mirror |
+| **M4b — Test directions separately** | Assess any trimmer direction using independently reviewed examples; do not infer correctness from a hair mask | Direction correctness and false-advice rate pass a separate predeclared gate | Do not show cutting directions |
+| **M5 — Repeat and unlock** | Run the same profile, labeling, evaluation, and hint gates for each remaining style and supported view | A pass record for each style/view combination | Leave failed combinations unavailable; the four-style goal does not mean all four are guaranteed feasible |
 
-## First implementation slice: M1
+Use the four [style profiles](styles/) as starting context, not as final barber
+standards. Keep evaluation people separate from people used to tune a model or threshold.
+Set the pass criteria before inspecting the final results. If fine-tuning is
+needed, collect a separate development set and preserve a final untouched test
+set. A style is available only for the views and conditions that pass.
 
-1. Create a React/TypeScript web app with a local webcam path, large live image,
-   mirror toggle, explicit camera start/stop, and an always-visible state label.
-2. Add a separate snapshot/reference pane; never replace live video silently.
-3. Define pairing/signaling runtime schemas and session expiry before transport.
-4. Add phone sender and receiver roles, QR pairing, device confirmation, and WebRTC.
-5. Handle denied camera access, missing camera, orientation change, tab
-   backgrounding, network loss, session expiry, and reconnect.
-6. Record pairing outcomes and latency on real hardware. Explain the network
-   path; a same-Wi-Fi success is not proof of arbitrary network support.
-7. Ask three people to attempt setup without coaching, fix the largest failure,
-   then record the next round. Keep these observations distinct from the later
-   formal comparison.
+## Product flow versus build order
 
-Deliver the ordinary mirror before working on head tracking.
+The intended user flow is: **photo → choose one of four previews → set up the
+phone camera → inspect the back/sides → receive supported guidance**.
 
-## Research focus: M4
+The build order starts with M1, a small vision experiment, because the preview
+generator cannot prove that computer vision can assess a fade. M2 makes the live
+camera usable; M3 adds personalized previews after the four-style target is
+grounded; M4 then proves one narrow guided slice before M5 expands to all four.
 
-**Question:** Does temporal validity information reduce incorrect displayed
-references at the same acceptance coverage as score-only gating?
+## Guidance evidence ladder
 
-Start with an existing detector score where available, then compare a simple
-rule using age/motion/box stability. If the chosen face model lacks a native score,
-use a clearly defined validity baseline; do not invent confidence to force the
-comparison. A later head detector may support score-based experiments.
+1. Hair/head mask works on the declared view.
+2. A style profile defines expected back/side fade regions with expert review.
+3. The system identifies a possible uneven region on held-out examples.
+4. A descriptive highlight is evaluated before any trimmer direction appears.
+5. Each of the four styles and each supported view passes its own checks.
 
-Only fit a small learned gate if enough annotated, participant-disjoint data
-exists. Keep label-derived correctness out of inference features. Report delayed
-results and dropped frames; smooth-looking overlays can still be wrong.
-See [evaluation](evaluation.md) and [career strategy](research/career-strategy.md).
+Do not skip a rung because a generated image looks convincing. The preview is
+not ground truth, and a model passing a segmentation check does not prove a
+cutting suggestion is correct.
 
-## Keep work in progress small
+## Project workflow
 
-- One active milestone, one integration branch, one useful demo state.
-- End each slice with a short decision log: problem, choice, evidence, limitation.
-- When blocked, reduce scope to the useful fallback before opening another model
-  or infrastructure project.
-- Maintain an issue per concrete outcome. Do not use percentage-complete figures
-  unless their denominator is defined.
-- Tests should protect contracts and meaningful failure cases. Do not inflate
-  test counts or add boilerplate to create the appearance of progress.
-
-## Portfolio release checklist
-
-- Explain what you built personally and what came from pretrained models/libraries.
-- Link every resume metric to a reproducible run; keep hypotheses out of results.
-- Include one difficult failure and how it changed the design.
-- Record versions, data/model license checks, participant counts, and limits.
-- Provide a synthetic demo requiring no private photos or paid API account.
-- Keep raw footage private; publish only consented examples.
-- Review visibility before any public release; this repository is currently private.
-- Use employer-specific evidence from the career doc; do not claim a haircut
-  system is validated for driving or guarantees an internship.
+- Keep one active milestone and one useful end-to-end state.
+- End each slice with a short decision log: question, choice, evidence, limits.
+- Keep raw camera footage, participant identity, and secrets out of Git.
+- Record model/data licenses, device/browser, camera view, sample sizes, and
+  failures for every evaluation.
+- Do not use percentages complete without a clear denominator.
+- See [evaluation](evaluation.md) for metrics and the [CV research](research/computer-vision.md)
+  for current technical risks.

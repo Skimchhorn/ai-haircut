@@ -1,10 +1,12 @@
-# Hairstyle previews — optional, planned
+# Personalized hairstyle previews — planned
 
-M7 adds a provider adapter returning `HairstylePreview`; begin with curated
-references and keep generation independent of the mirror.
+M3 adds a provider adapter returning `HairstylePreview` for the four supported
+styles. Build it after the CV feasibility check. Keep generation separate
+from the mirror and the validated style profiles used by guidance.
 
-Image output does not imply validated physical guidance. Return `templateId: null`
-for inspiration without a supported reference. Keep API credentials server-side,
-obtain explicit photo-upload consent, and document retention/deletion behavior.
+Image output does not imply validated physical guidance. A preview is for style
+selection; it is not a target mask, a measured haircut, or proof that the user can
+achieve the result. Keep API credentials server-side, obtain explicit photo-upload
+consent, and document retention/deletion behavior.
 
 No provider, API key, billable request, or cloud upload is configured.

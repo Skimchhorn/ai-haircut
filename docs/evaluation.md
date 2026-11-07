@@ -27,6 +27,15 @@ calculations. A small convenience pilot supports narrow, exploratory conclusions
 
 ## Metric definitions
 
+For haircut guidance, report results separately for each supported style and
+camera view. A generated preview is not a reference label: expert-reviewed fade
+zones or annotations must define what the model is assessed against. Distinguish
+“hair detected,” “fade region located,” “blend judged correctly,” and “cutting
+direction correct”; success at one does not establish the next.
+The draft [style profiles](styles/) identify the names and hypotheses to review;
+they are not final labels until an experienced barber confirms the distinctions,
+especially between low taper and low fade.
+
 | Metric | Definition |
 | --- | --- |
 | Eligible frame | Frame within a preregistered view/task operating envelope; annotated independently of the policy's output |
@@ -40,6 +49,8 @@ calculations. A small convenience pilot supports narrow, exploratory conclusions
 | Sample age at render | Receiver render time minus receiver sample time; excludes camera/transport/decode |
 | End-to-end video delay | Physical event at the camera to corresponding visible event at the display; optical or justified synchronized measurement |
 | Alignment error | Displacement of reference relative to the current visible target, with motion/lag cases separately analyzed |
+| Fade-zone localization | Agreement between the indicated fade region and expert-reviewed region labels, per style and view |
+| Guidance correctness | Correctness of a displayed check or direction against independent expert review; report false advice and abstention separately |
 | Reacquisition | Time/frames from return to an eligible observable state to a correct accepted result |
 | Time to usable view | Time from opening the entry flow to a correctly oriented usable image, according to a task rubric |
 
@@ -57,6 +68,7 @@ frames are not independent participants.
 | Reference sample age | Suppress over 250 ms | Coarse receiver-side reference only; not validated cutting latency |
 | Video / inference cadence | Explore ~30 FPS video and 5/10/15 Hz inference | Measure actual achieved rates, thermal drift, dropped work |
 | Overlay benefit | ≥20% median task-time improvement over plain video, with no increase in orientation errors | Positioning/inspection, tools put down |
+| Style-specific guidance | Predeclared per-style and per-view correctness and abstention gates on participant-disjoint data | No aggregate score may hide a failing style/view; generated images do not count as labels |
 | Optimization adoption | ≥20% p95 stage improvement with ≤1 percentage-point preregistered quality loss | Same hardware/data; include transfer/preprocessing |
 
 Do not make success depend on hitting a flattering threshold. If a gate fails,

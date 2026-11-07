@@ -1,7 +1,7 @@
 # AI HairCut
 
-**A camera-first smart mirror for inspecting your hair—with computer vision that
-knows when to stop drawing.**
+**A camera-first assistant for previewing and working toward four barber-named
+styles with computer-vision guidance.**
 
 [![CI](https://github.com/Skimchhorn/ai-haircut/actions/workflows/ci.yml/badge.svg)](https://github.com/Skimchhorn/ai-haircut/actions/workflows/ci.yml)
 ![Node 24](https://img.shields.io/badge/Node-24-339933?logo=nodedotjs&logoColor=white)
@@ -9,19 +9,20 @@ knows when to stop drawing.**
 ![Stage](https://img.shields.io/badge/Stage-foundation-orange)
 ![Ownership](https://img.shields.io/badge/Ownership-solo-blue)
 
-AI HairCut aims to turn a phone and a second display into a useful self-haircut
-viewing assistant. Open the mirror, orient the image, inspect the back and sides,
-and use supported visual references. Hairstyle previews are an optional addition.
+AI HairCut aims to help someone who cuts their own hair see the back and sides,
+preview a supported style on their own photo, and receive visual guidance while
+working toward it. The four target styles are low taper, low fade, mid fade, and
+high fade. These are product goals, not proven computer-vision capabilities.
 
 This is a **solo portfolio project** for AI, ML, computer vision,
 automotive/autonomy, and software engineering internships at Canadian employers.
 The priority is a working product plus reproducible evidence: latency, geometric
 alignment, model failure analysis, and human usability.
 
-> **Current state:** repository foundation, research, typed contracts, a synthetic
-> guidance demo, and automated tests. The live mirror, camera pairing, CV models,
-> and hairstyle generation are **not implemented yet**. No model accuracy or live
-> performance is claimed.
+> **Current state:** M0 repository foundation, research, typed contracts, a
+> synthetic guidance demo, and automated tests. The live mirror, camera pairing,
+> personalized previews, vision model, fade analysis, and cutting guidance are
+> **not implemented yet**. No model accuracy or live performance is claimed.
 
 [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) ·
 [Market research](docs/research/market.md) ·
@@ -29,26 +30,20 @@ alignment, model failure analysis, and human usability.
 [Internship strategy](docs/research/career-strategy.md) ·
 [GitHub milestones](https://github.com/Skimchhorn/ai-haircut/milestones)
 
-## The useful product comes first
+## The intended user flow
 
-The difficult moment is seeing and interpreting the back of your own head.
-The core flow should work before a user uploads a photo or waits for AI.
+1. Upload a photo with consent and generate four personalized fade previews.
+2. Choose one supported style: low taper, low fade, mid fade, or high fade.
+3. Put a phone behind you and view its live camera feed on a laptop or tablet.
+4. Select the back or a side view. Computer vision compares visible fade areas
+   with a separately defined profile for the chosen style.
+5. See a highlighted area or a simple trimmer direction only when that
+   style/view has been tested. Otherwise, keep the live mirror and hide guidance.
 
-1. **Open mirror:** use a webcam or pair a phone with a short-lived QR session.
-2. **Set up the view:** position the camera, check lighting, and calibrate mirroring.
-3. **Inspect:** watch the live image, zoom, and compare a separately labeled snapshot.
-4. **Use supported references:** show a coarse overlay only when the view and
-   observation are usable. Keep plain video when tracking is unavailable.
-5. **Explore a style, optionally:** choose a reference or consent to a generated
-   preview. An image never becomes an automatic cutting plan.
-
-These are planned product behaviors. **Rear-head video is in scope; automatic
-rear-head tracking requires separate validation.** Face landmarks are not a
-solution when the face is invisible. No precise blade directions, guard settings,
-hair-length measurements, or haircut-completion claims are in the MVP.
-
-See [the product specification](docs/product.md) for recovery, accessibility,
-privacy, and usability requirements.
+These are planned behaviors, not current features. A generated preview is not
+proof of a correct cutting plan. Hair detection alone cannot tell whether a fade
+blends well. The [product brief](docs/product.md) and [roadmap](docs/roadmap.md)
+describe the staged validation needed before any guidance is enabled.
 
 ## Why investigate this?
 
@@ -62,9 +57,9 @@ Sources checked **October 19, 2026**. These describe adjacent economic activity,
 not a validated market size for this app.
 
 Virtual try-ons, physical self-cut mirrors, and phone-webcam tools already exist.
-The opportunity hypothesis is a better **setup → inspection → failure recovery**
-workflow, measured against plain video. Willingness to pay and repeated use are
-unknown. [Competitor comparison and validation plan](docs/research/market.md).
+The opportunity hypothesis is a useful **photo preview → live view → supported
+fade guidance** workflow. Willingness to pay, repeat use, and the technical
+quality of guidance are unknown. [Competitor comparison and validation plan](docs/research/market.md).
 
 ## Solo milestones
 
@@ -74,21 +69,50 @@ weekly availability and recruitment determine the real schedule.
 | Milestone | Deliverable | Evidence required | State |
 | --- | --- | --- | --- |
 | **M0 — Foundation** | Repo, research, contracts, conservative policy, projection, CI | Clean install, typecheck, tests, synthetic demo | Implemented |
-| **M1 — Useful mirror** | Webcam → phone pairing → clear live video and recovery | Repeat pairings on two declared device/browser pairs; usable start/stop | Planned |
-| **M2 — CV baseline** | One supported-view model with instrumented overlays | Frame identity, transform tests, failure replay, p50/p95 timing | Planned |
-| **M3 — Evaluation data** | Consent, participant-disjoint splits, annotations | Versioned manifest, baseline report, failure gallery | Planned |
-| **M4 — CV/ML study** | Temporal validity versus a suitable simple baseline | Error/coverage curves, ablations, held-out results | Planned |
-| **M5 — Usability and performance** | Observed inspection tasks and targeted improvements | User outcomes and measured before/after trade-offs | Planned |
-| **M6 — Portfolio release** | Reproducible report, two-minute demo, technical walkthrough | Another engineer can run and assess the work | Planned |
-| **M7 — Optional previews** | Curated/generated style exploration | Does not delay the mirror; upload consent; unsupported styles handled | Deferred |
+| **M1 — Vision feasibility** | Test hair perception on one fade and one back view | Licensed model/data, failure review, proceed-or-adjust decision | Planned |
+| **M2 — Live camera mirror** | Phone-to-screen video, pairing, view selection, recovery | Repeat pairing trials and reliable start/stop on declared devices | Planned |
+| **M3 — Four style previews** | Generate and choose one personalized preview for each supported fade | Four style IDs, clear photo consent, preview-to-style mapping | Planned |
+| **M4 — First guidance slice** | One style and one view; compare hair/fade zones | Expert-checked examples, zone error, uncertainty and failure report | Planned |
+| **M5 — Four-style guidance** | Extend to low taper, low, mid, and high fade across supported views | Per-style and per-view validation before enabling hints | Planned |
+| **M6 — Human evaluation** | Test setup, guidance clarity, recovery, and performance | Consented study, held-out people, failures and trade-offs reported | Planned |
+| **M7 — Reproducible release** | Clean setup, report, short demo, architecture walkthrough | Another person can reproduce and assess the evidence | Planned |
 
 Every milestone has dependencies, acceptance criteria, and a fallback in
 [the detailed roadmap](docs/roadmap.md). All are owned by one developer.
 
+### Computer-vision work breakdown (WBS)
+
+| Step | Work | Gate to continue |
+| --- | --- | --- |
+| **M1a** | Define one fade, one back view, and how an expert marks the target | Written test and labeling guide |
+| **M1b** | Try a licensed, existing hair model on real examples | Review masks and failure cases |
+| **M1c** | Define the fade target with an experienced cutter | Reviewed examples and labels |
+| **M1d–e** | Measure against people not used for tuning; decide go, narrow, or stop | Report errors and uncertainty; do not infer fade quality from hair detection alone |
+| **M4a–b** | Test a cautious area hint, then any trimmer directions separately | Each passes its own pre-set accuracy and false-advice checks |
+| **M5** | Repeat the checks for the remaining fades and camera views | Enable guidance only for passing style/view combinations |
+
+This work is planned. The target is four barber-named styles; it is not a claim
+that all four will pass. See the [roadmap](docs/roadmap.md) for full acceptance
+criteria.
+
+### Four style definitions and CV baselines
+
+These names appear in barber education and educator examples, but they are not
+fixed computer-vision labels. Each profile records a working definition and a
+proposed way to annotate and evaluate it. The boundaries, especially between
+low taper and low fade, need barber review before training data is labeled.
+
+| Style | Barber definition | CV baseline |
+| --- | --- | --- |
+| Low taper | [Profile](docs/styles/low-taper.md) | [Evaluation](docs/styles/low-taper-cv.md) |
+| Low fade | [Profile](docs/styles/low-fade.md) | [Evaluation](docs/styles/low-fade-cv.md) |
+| Mid fade | [Profile](docs/styles/mid-fade.md) | [Evaluation](docs/styles/mid-fade-cv.md) |
+| High fade | [Profile](docs/styles/high-fade.md) | [Evaluation](docs/styles/high-fade-cv.md) |
+
 ## Engineering thesis
 
-**Can frame age and temporal consistency reduce incorrect overlays at the same
-acceptance coverage as a simpler validity or model-score baseline?**
+**Can computer vision identify fade areas that need attention, and can
+style-specific hints help without showing misleading guidance?**
 
 This creates a focused study with baselines, annotation, participant-disjoint
 evaluation, uncertainty handling, and performance trade-offs. Use native detector
@@ -108,11 +132,11 @@ This consumer-camera project does not establish automotive-domain validation.
 | Measure | Current evidence |
 | --- | --- |
 | Code verification | Strict TypeScript and synthetic policy/geometry regression tests |
-| Validated live haircut templates | **0** |
+| Supported fade styles with validated guidance | **0 of 4 target styles** |
 | Evaluated participants / production users | **0 / 0** |
 | Live pairing, video latency, inference latency | **Not measured** |
 | CV accuracy and accepted coverage | **Not measured** |
-| Proposed freshness limit | **250 ms since receiver sampling**; unvalidated coarse-reference hypothesis |
+| Fade-zone accuracy, advice correctness, and accepted guidance coverage | **Not measured** |
 | Proposed cadence experiment | ~30 FPS video; compare 5/10/15 Hz inference—not achieved results |
 
 The demo produces synthetic decisions, not benchmark results. Targets and
@@ -150,7 +174,7 @@ flowchart LR
   CV --> Gate["Validity + freshness policy"]
   Gate --> Display["Video + reference / plain mirror"]
   Video --> Display
-  Style["Optional style preview"] -->|"known reference metadata"| Gate
+  Style["Selected supported fade profile"] -->|"validated style metadata"| Gate
 ```
 
 The live architecture is planned. The policy and geometry helpers are implemented.
@@ -165,7 +189,7 @@ packages/
   shared/src/             implemented TypeScript contracts
   guidance/src/           implemented reference policy and transforms
   computer-vision/        planned model adapters
-  generative-ai/          optional planned preview adapter
+  generative-ai/          planned personalized preview adapter
 tests/                    synthetic failure and geometry regressions
 scripts/                  runnable contract demo
 docs/                     product, roadmap, evaluation, research

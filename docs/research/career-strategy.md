@@ -2,9 +2,9 @@
 
 Research checked **October 19, 2026**. All employer sources below are primary sources. Links describe the evidence available on that date; an office, internship program, or visible application page does not guarantee an available position when someone applies.
 
-AI HairCut can support applications for AI, ML, computer vision, automotive software, and engineering internships at large employers in Canada. Its strongest story is a **measured real-time perception system that helps a person inspect their own hair**, with useful behavior when perception fails.
+AI HairCut can support applications for AI, ML, computer vision, automotive software, and engineering internships at large employers in Canada. Its intended product is a **personalized self-haircut assistant for four barber-named styles**, with measured real-time perception and useful behavior when perception fails.
 
-The proposed positioning is: “I built a camera assistant, evaluated its failure modes, and improved its accuracy–latency tradeoff.” A generated hairstyle preview is a useful product feature. The more distinctive technical work is connecting a changing camera view to correctly aligned, timely, uncertainty-aware visual feedback.
+The proposed positioning is: “I built a camera assistant for four barber-named styles, evaluated its failure modes, and improved its accuracy–latency tradeoff.” Personalized hairstyle previews support style choice; they are separate from the style profiles and evidence needed for CV guidance. The more distinctive technical work is connecting changing camera views to correctly aligned, timely, uncertainty-aware feedback.
 
 This is a portfolio strategy, not evidence that any capability or result has already been implemented. “Automotive” is the working interpretation of the original request’s “Automative.”
 
@@ -99,7 +99,7 @@ Python is appropriate for annotation checks, evaluation, plots, and optional tra
 
 ## A flexible 10–12-week solo sequence
 
-These are planning estimates, not a deadline or an assumption about weekly availability. Work through completion gates in order. A working mirror comes first; one substantial CV/ML study comes next.
+These are planning estimates, not a deadline or an assumption about weekly availability. Work through completion gates in order. A small CV feasibility test comes first, followed by the mirror and preview flow, then staged, measured guidance.
 
 The recommended research question is: **Can a temporal validity gate reduce incorrect overlays at the same coverage as a detector-confidence threshold?** This stays close to the product’s real difficulty: a plausible detection can still be stale, unstable, or attached to the wrong visible frame.
 
@@ -114,9 +114,9 @@ Start with confidence-only gating and a simple hand-tuned temporal gate as basel
 | Weeks 9–10: usability and targeted performance | Does the result help the actual user? | Observe at least five consenting users attempting inspection tasks without coaching; report confusion and recovery. Run one profiling-led optimization only if performance blocks usability. |
 | Weeks 11–12: reproducibility and applications | Can another engineer reproduce and assess the work? | Evaluate the chosen candidate on the frozen test, publish results and limitations, provide clean setup instructions, and record a two-minute demo plus technical walkthrough. Select job-specific evidence and finish resume bullets. |
 
-For a 10-week version, combine the last two phases and defer optional generation polish or optimization. If recruiting participants or validating a model takes longer, extend the sequence. Do not make the evaluation smaller while keeping the same claims.
+For a 10-week version, combine the last two phases and defer preview polish or optimization. Keep the four-style goal, but only claim guidance for styles and views that pass evaluation. If recruiting participants or validating a model takes longer, extend the sequence. Do not make the evaluation smaller while keeping the same claims.
 
-Avoid opening a new research direction every week. A reliable product plus a controlled temporal-gating study already offers substantial depth. Back-view modeling, clipper tracking, hair-length estimation, persistent 3D head maps, and automated cutting remain separate research proposals. Add hairstyle generation after the camera workflow works, if it improves the product story enough to justify the time.
+Avoid opening a new research direction every week. A controlled CV feasibility study and four-style product path already offer substantial depth. Back-view modeling and fade assessment are central experiments; clipper tracking, hair-length estimation, and persistent 3D head maps are optional extensions. Directional cutting advice is a later goal that must pass its own style/view evaluation before activation.
 
 ## Resume and interview material
 

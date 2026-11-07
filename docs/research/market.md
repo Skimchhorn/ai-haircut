@@ -7,14 +7,18 @@ The primary goal is a **solo internship portfolio project**. Commercial validati
 
 ## Recommendation
 
-Build a **camera-first smart mirror for people who already cut or maintain their own hair**.
-The first useful outcome should be seeing the back of one's head clearly, with understandable orientation and connection status.
-Make hairstyle previews optional; users should reach the mirror without uploading a selfie, generating an image, or creating an account.
-Add computer vision only when it improves a measured task beyond a plain video feed.
+Test a **personalized self-haircut assistant for people who cut their own hair**.
+The product goal is four barber-named styles: low taper, low fade, mid fade,
+and high fade.
+The planned journey is a personal preview, style choice, phone-to-laptop/tablet
+mirror, then computer-vision feedback on back and side views. Each step remains
+subject to feasibility and user testing; these are goals, not current capabilities.
 
-This preserves the original idea while reducing the number of things that must succeed before a user receives value.
-It also creates a stronger engineering portfolio: real-time perception, uncertainty handling, privacy-conscious architecture, and reproducible evaluation.
-For solo execution, finish one usable vertical slice before exploring another: mirror and setup, then one evaluated perception capability, then optional generation.
+The build order starts with a narrow CV feasibility test, then the live mirror,
+then four personalized previews, and finally staged guidance. This checks the
+hardest technical assumption before investing in preview generation. It also
+creates a stronger engineering portfolio: real-time perception, uncertainty
+handling, privacy-conscious architecture, and reproducible evaluation.
 Prioritize work that produces both a usable improvement and an artifact an interviewer can inspect.
 
 ## What the evidence establishes
@@ -59,7 +63,9 @@ Wahl says it consulted hundreds of self-haircutters and observed awkward grip ch
 That is useful manufacturer-reported qualitative evidence about ergonomics, not a survey prevalence estimate. [Wahl product-development release, 2024](https://wahlusa.com/press/evolutionary-change-in-hair-clipper-revolutionizes-self-haircutting-)
 
 **Inference:** The credible opening is a focused workflow joining clear rear-head visibility, helpful positioning, and explicit uncertainty.
-There is not yet evidence that people want automated cutting commands or will pay for another preview generator.
+There is not yet evidence that people want automated cutting guidance or will
+pay for personalized previews. Treat the four-style workflow as the product
+hypothesis to test, not an established market need.
 
 ## Initial user segments
 
@@ -67,7 +73,7 @@ There is not yet evidence that people want automated cutting commands or will pa
 | --- | --- | --- |
 | Existing self-cutters maintaining a simple short style | Inspect the back/sides with less mirror juggling | Start here: they already have the behaviour and equipment; still verify whether the screen improves it. |
 | People doing touch-ups between professional visits | Inspect a particular area or compare with a saved reference | Promising second segment; measure inspection value without promising professional results. |
-| Beginners attempting a new fade | Learn a complex physical skill | Defer prescriptive guidance. A stable overlay cannot supply motor skill or validate remaining hair length. |
+| Existing self-cutters attempting a supported fade | Check whether the back and sides match a chosen fade | Core target to investigate. Begin with one style/view and visual check areas; only add cutting directions after separate validation. |
 | Barbers or educators | Demonstrate head regions and review a student's positioning | Separate B2B hypothesis; interview them before building accounts, scheduling, or multi-tenant infrastructure. |
 
 Recruit across hair textures, skin tones, hair/background contrast, hairstyles, glasses, head coverings where relevant, and device classes.
@@ -78,7 +84,7 @@ Record which conditions are supported and where the system abstains.
 
 All items in this section are **proposals**.
 
-1. **Open mirror first:** the main action starts a preview or pairing flow; style exploration remains accessible alongside it.
+1. **Choose a supported style:** take or upload a photo, review generated previews for the four supported styles, and select one. Keep generated appearance separate from the validated style profile used by CV.
 2. **Pair with a visible result:** show a short-lived QR/session code and a device confirmation, then immediately display the camera image.
 3. **Teach the physical setup:** show where to place the phone and screen, use a stable stand, and check lighting before showing overlays.
 4. **Calibrate direction:** ask the user to move a hand to one side and explicitly choose mirrored or unmirrored display.
@@ -86,7 +92,7 @@ All items in this section are **proposals**.
 6. **Preserve a useful fallback:** ordinary live video remains useful when detection is unavailable; clearly mark a disconnected or frozen feed.
 7. **Separate inspection from live viewing:** freeze/reference images carry a prominent “snapshot” state so users do not mistake them for current video.
 8. **Keep the default session ephemeral:** process CV on the receiving device where feasible; do not record or upload camera frames by default.
-9. **Make cloud generation a separate choice:** explain photo transfer and provider retention before upload; allow a stock reference instead.
+9. **Make photo generation a clear choice:** explain photo transfer and provider retention before upload; do not imply a generated preview proves the cut is achievable.
 10. **Hide unsupported precision:** suppress stale or uncertain overlays and label regions as visual references; do not invent clipper guards or millimetre accuracy.
 
 Local inference is a design objective, not a claim that all network traffic stays local.
@@ -151,7 +157,7 @@ Small pilot results guide the next build; they do not establish general efficacy
 | Overlay adds value | Median inspection/positioning task time improves by at least 20% versus plain video, without increased orientation errors | If missed, simplify the overlay or ship the useful mirror without it. |
 | Failure handling is understandable | All 8 participants recognize a simulated frozen feed and tracking-loss state | If missed, change the status/fallback design before real cutting use. |
 | Repeat usefulness | At least 5 of 8 pilot participants return for a second relevant session within 30 days | If missed, investigate task frequency and friction; do not assume subscription demand. |
-| Preview earns its cost | In a later controlled comparison, optional preview improves supported-style selection without delaying mirror setup | If absent, keep generation as an optional showcase or remove it from the core journey. |
+| Preview earns its cost | A controlled comparison shows previews help people choose among the four supported styles without confusing the planned result with a guarantee | If absent, revise the preview step before expanding generation. |
 
 ## Portfolio value independent of commercial outcome
 

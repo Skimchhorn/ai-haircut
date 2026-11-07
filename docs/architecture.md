@@ -13,10 +13,10 @@ flowchart LR
   Video["Receiver browser<br/>live video element"]
   Sample["Latest-frame sampler<br/>receiver clock + epoch"]
   CV["CV worker / adapter<br/>observations"]
-  Policy["Local guidance policy<br/>freshness + supported views"]
+  Policy["Local guidance policy<br/>supported style + view + uncertainty"]
   Overlay["Overlay renderer<br/>contain + mirror transform"]
-  Choice["Optional style selection"]
-  Generate["Server-side generation adapter<br/>explicit photo upload"]
+  Choice["Choose one of four barber-named styles"]
+  Generate["Consent-based preview generation<br/>explicit photo upload"]
   Provider["Image provider"]
   Reference["Curated reference / preview<br/>template association"]
   Phone <-->|"SDP / ICE, no frames"| Signal
@@ -33,18 +33,20 @@ flowchart LR
 
 | Decision | Reason | Limit / revisit condition |
 | --- | --- | --- |
-| Browser first; React + TypeScript client when M1 starts | Easy second-device entry and shared language; no app-store install | Test mobile camera, backgrounding, and browser support on real devices |
+| Browser first; React + TypeScript client when M2 starts | Easy second-device entry and shared language; no app-store install | Test mobile camera, backgrounding, and browser support on real devices |
 | Vite client, minimal Node signaling server | No SEO/SSR requirement; fewer framework layers | Add an API endpoint only when pairing or generation needs one |
 | WebRTC media; WebSocket signaling | Media transport and session metadata have different jobs | ICE/TURN and mobile networking require real integration tests |
 | Receiver-side inference | Laptop resources; camera stays a simple capture device | Worker support and copies can dominate latency; profile first |
 | Local pure guidance function | Deterministic tests, fast fallback, no cloud inference dependency | A policy cannot fix an inaccurate model or bad coordinate transform |
-| Curated references before generated previews | Removes cost/latency dependency from the first useful session | Image generation remains optional and has its own retention policy |
+| Prove vision feasibility before preview generation | A convincing generated image does not show whether CV can assess a fade | Keep the preview step small and opt-in; generation has separate cost and retention needs |
 | In-memory sessions; no database | Ephemeral one-camera/one-viewer v1 | Restart invalidates sessions; introduce persistence only for an approved feature |
 | One npm project, logical `packages/` directories | Small toolchain for a solo developer | Adopt npm workspaces if packages actually need independent builds |
 | Python only for a justified experiment | Good annotation/evaluation ecosystem | No separate Python inference server in the initial product |
 
 There is no implemented Vite client, signaling server, model adapter, or hosted
-generation endpoint yet. Folder README files are contracts for future work.
+generation endpoint yet. The four-style workflow is the product goal; these
+boundaries are proposed work, not implemented capabilities. Folder README files
+are contracts for future work.
 
 ## Frame path and time semantics
 
@@ -74,10 +76,11 @@ network, and decode delay. Measure end-to-end video delay separately.
 See the [primary-source CV research](research/computer-vision.md).
 
 The implemented 250 ms sample-age limit is an **unvalidated coarse-reference
-hypothesis**. It does not ensure that a moving head still matches an old box.
-Motion-aware rejection, stable-view detection, fresh-video detection, and optical
-latency measurement belong to M2/M4. Never present the current helper as a complete
-live safety system.
+hypothesis**. It does not ensure that a moving head still matches an old box or
+that an area is blended well. Motion-aware rejection, fade-zone assessment,
+style-specific checks, fresh-video detection, and optical latency measurement
+belong to later milestones. Never present the current helper as validated cutting
+guidance.
 
 ## Geometry
 
@@ -122,9 +125,12 @@ synthetic-only. Setting an enum to approved is not evidence: require a linked
 evaluation before any live template is added.
 
 `HairstylePreview` distinguishes idle/generating/completed/failed. A completed
-image can have `templateId: null`; generation never grants guidance capability.
-`GuidanceDecision` is either a coarse reference or a paused state with zero
-overlays. No current contract expresses physical cutting commands.
+image can have `templateId: null`; a generated picture is not a machine-readable
+target and never grants guidance capability by itself. Guidance needs a separate,
+reviewed style profile and validated observation. `GuidanceDecision` is either a
+coarse reference or a paused state with zero overlays. No current contract
+expresses physical cutting commands; directional tool advice remains future work
+that needs direct evidence.
 
 TypeScript types are not network validation. The guidance helper validates fields
 it uses; M1 must add complete runtime message validation at the signaling boundary.
@@ -137,7 +143,7 @@ it uses; M1 must add complete runtime message validation at the signaling bounda
 | Pairing | Create expiring session; request join; approve device; consume token | HTTPS + WebSocket signaling |
 | Sampler → CV | Disposable frame/bitmap plus `FrameReference` | Local worker message, transferable where supported |
 | CV → guidance | `Observation` | Local function / validated worker message |
-| Selection → guidance | Known reference template metadata | Local application state |
+| Selection → guidance | Allowlisted style profile, view, and validation status | Local application state |
 | Guidance → UI | `GuidanceDecision` plus source-to-display transform | Local render state |
 | Preview request | Uploaded image + allowlisted style identifier | Separate opt-in HTTP endpoint |
 | Preview response | `HairstylePreview` | HTTP; no model keys in client |
@@ -167,7 +173,7 @@ consented data transfer with provider-specific deletion behavior.
 ## Repository map
 
 - `apps/web/`: future mirror UI and camera sender routes.
-- `apps/server/`: future signaling and optional generation proxy.
+- `apps/server/`: future signaling and consent-based generation proxy.
 - `packages/shared/`: implemented public types.
 - `packages/guidance/`: implemented policy and projection helper.
 - `packages/computer-vision/`: future model adapters; no model downloaded.

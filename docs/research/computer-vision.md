@@ -2,7 +2,18 @@
 
 Research checked **October 19, 2026**. This document contains engineering recommendations and proposed experiments. It does not report implemented models, completed evaluations, or achieved performance.
 
-The strongest first version is a useful live mirror with an optional, explicitly limited perception layer. Make rear-head viewing useful through camera placement, zoom, a clear mirror toggle, and a separate frozen reference. Add automatic overlays only for camera views supported by evidence. This preserves the central usability benefit while creating a credible path toward a deeper CV project.
+The product goal is a photo-based preview followed by guidance for four styles:
+low taper, low fade, mid fade, and high fade. Build order starts with a CV
+feasibility experiment, then the live mirror, previews, and staged guidance.
+Start the experiment with one style and one view; expand only when evidence
+supports it. Hair segmentation alone cannot tell whether a fade blends well or
+what the user should cut. Generated previews are for choosing a style, not
+ground truth for the guidance model.
+
+The working definitions and per-style CV baselines are collected in
+[`docs/styles/`](../styles/) and linked from the [product brief](../product.md).
+They translate common style names into questions for a barber to resolve, not
+final ground-truth labels.
 
 This is now a **solo portfolio project**. Build one end-to-end slice before choosing one substantial CV contribution. A 10–12 week sequence is an optional planning frame, not a promised delivery date; weekly availability and recruitment are unknown. The repository foundation can validate contracts, transforms, and failure handling with synthetic observations while camera transport and live models remain future milestones.
 
