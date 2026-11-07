@@ -1,9 +1,9 @@
 # M1: rear-view low-fade feasibility
 
-**Status: in progress; public mask benchmark run, reviewed fade labels missing.**
-The offline mask runner is implemented. M1 is not complete and no style/view
-has passed. A successful synthetic smoke run only establishes that the model
-can execute on this computer.
+**Status: complete under the owner-approved AI-review feasibility scope.**
+The owner explicitly replaced M1's human barber review requirement with
+AI-authored labels and separate AI review. See the [acceptance record](m1-ai-acceptance.md).
+This closes the exploratory milestone, not validation of a style or cutting advice.
 
 The user has requested online sources rather than supplying photos. A
 [two-model comparison on three publicly licensed photos](m1-public-results.md)
@@ -48,7 +48,7 @@ application's guidance policy.
   for the local nonprofit research benchmark linked above. It is not a source
   of consented study participants or commercial training permissions.
 
-## Annotation and acquisition draft — requires barber approval
+## Original expert-study draft — deferred beyond revised M1
 
 The recruitment plan below is retained as the original study design, not a
 request for the user to supply photos. Current work uses licensed online
@@ -127,15 +127,10 @@ the runner now accepts that representation and still checks pixel dimensions
 and class IDs. Python experiment checks are run separately from the existing
 TypeScript CI. This evidence verifies the runner only.
 
-| Step | Evidence now | Still required |
-| --- | --- | --- |
-| M1a | Candidate, scope and draft protocol recorded | Barber-reviewed guide and frozen acceptance thresholds |
-| M1b | Two models, three public probes and 210 published test images; rear failures inspected | Verified low-fade rear-view data in the declared operating conditions |
-| M1c | Existing style profile linked | Expert-confirmed fade regions and labels |
-| M1d | Published-mask IoU measured on 210 images including a fixed four-image rear subset | Person-disjoint target evaluation; fade-zone baseline and uncertainty results |
-| M1e | **Hold: insufficient evidence** | Review actual results and decide go, narrow or stop |
-
-The hold reflects missing target evidence and the failures in the public probes.
-Do not replace those inputs with generated people, guessed barber labels or a
-passing blank-image smoke check. M1 remains open until its acceptance evidence
-exists. No live mirror, image generator or guidance model has been implemented.
+The original expert-study requirements above remain a future evaluation design,
+not blockers for the revised M1. Current evidence and acceptance are tracked in
+[the roadmap](../roadmap.md) and [AI acceptance record](m1-ai-acceptance.md).
+Two models were evaluated on 210 published images; three rear-view photographs
+have provisional annotations and separate AI review. The decision is **narrow**:
+proceed with the mirror and research prototype; keep guidance disabled.
+No live mirror, image generator or fade-guidance model has been implemented.

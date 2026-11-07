@@ -1,6 +1,6 @@
-# M1: measured public hair-segmentation baseline
+ # M1: measured public hair-segmentation baseline
 
-**M1 remains in progress. Decision: continue hair-perception research; do not
+**M1 is complete under the [revised AI-review scope](m1-ai-acceptance.md). Decision: continue hair-perception research; do not
 enable fade assessment or cutting hints.** Results below are measured model
 outputs, not a promise of haircut quality.
 
@@ -83,9 +83,10 @@ Image and Vision Computing 71 (2018), 25–37.
 - **Decision:** narrow the current capability to offline hair-mask research.
   Keep guidance disabled. A dense/short-hair boundary needs a separate definition
   and labeled evaluation; a segmentation mask does not supply that definition.
-- **Remaining gate:** M1a/M1c target review and the task-specific part of M1d.
-  Published hair masks satisfy an exploratory segmentation benchmark, not those
-  missing haircut labels. M1 is not marked complete by weakening its criteria.
+- **Scope change:** the owner explicitly accepted provisional AI annotation and
+  separate AI review for M1. The [acceptance record](m1-ai-acceptance.md) closes
+  that exploratory scope. Original expert and person-disjoint haircut gates
+  were not passed; they are not claimed as evidence of completion.
 
 No action or photo upload is requested from the user. Online-source research is
 the current acquisition route; absence of expert labels remains a reported gap.

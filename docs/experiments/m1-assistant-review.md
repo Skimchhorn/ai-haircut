@@ -25,6 +25,13 @@ binary good/bad haircut score without an explicit definition and evaluation.
 
 ## How this changes the next experiment
 
+A [second AI review](m1-second-ai-review.md) inspected the same three originals
+without reading these labels or the benchmark outputs first. Its coarse labels
+match this review: inspect the upper transition for Frame00960 and Frame00974;
+no obvious harsh line visible for Frame00975. This is agreement on three
+development examples, not an accuracy estimate. Shared model biases and image
+ambiguity remain, so neither review validates the other as ground truth.
+
 We can use these examples to prototype an annotation rubric and compare what
 different visual methods notice. Keep label provenance as `assistant-provisional`,
 retain ambiguous cases, and record reviewer exposure to model predictions.

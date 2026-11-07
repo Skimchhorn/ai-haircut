@@ -1,7 +1,9 @@
 # M1 remaining data gates: online-source review
 
-Checked November 7, 2026. **M1 is blocked on independently reviewed fade
-annotations; the segmentation benchmark is complete.** This review does not
+Checked November 7, 2026. **Historical gap analysis of the original M1 gates.**
+The owner subsequently accepted AI review instead of human barber review for
+M1. The [revised acceptance record](m1-ai-acceptance.md) closes that exploratory
+scope; the limitations below still apply to claims of haircut accuracy. This review does not
 claim that no suitable dataset exists anywhere. It records the primary sources
 checked and why they do not yet close the project's specified gates.
 
@@ -9,6 +11,10 @@ Following the user's request for assistant judgment, a
 [provisional visual review](m1-assistant-review.md) now supplies three development
 annotations. Those can inform a prototype but do not establish independent
 barber validation. The original acceptance gates below are still unresolved.
+A [separate AI agent review](m1-second-ai-review.md) now supplies a second set
+of provisional labels from the originals, without prior exposure to those
+annotations. The three coarse labels agree; this does not replace the missing
+expert references or measure fade accuracy.
 
 | Source | Established by its authors | Missing for this project's M1 |
 | --- | --- | --- |
@@ -22,7 +28,7 @@ page in the web retrieval tool, not an inspectable file listing. Authentication
 was not established as required, so no credentials were requested. No dataset
 files were downloaded, no form was submitted, and nobody was contacted.
 
-## Exact acceptance trace
+## Original acceptance trace — superseded for M1 closure
 
 - **M1a:** a fixed experimental protocol exists, but no barber has reviewed the
   low-fade target annotation guide. Open.

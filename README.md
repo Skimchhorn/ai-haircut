@@ -22,9 +22,17 @@ alignment, model failure analysis, and human usability.
 > **Current state:** M0 repository foundation, research, typed contracts, a
 > synthetic guidance demo, and automated tests. M1 now has an offline hair-mask
 > experiment and a [210-image model benchmark](docs/experiments/m1-figaro-results.md);
-> labeled rear-view evaluation and barber review are pending. The live mirror, camera pairing, personalized previews, live
+> M1 is complete under the [owner-approved AI-review scope](docs/experiments/m1-ai-acceptance.md). The live mirror, camera pairing, personalized previews, live
 > vision integration, fade analysis, and cutting guidance are
 > **not implemented yet**. No fade-quality accuracy or live performance is claimed.
+
+**M1 verification:** a fresh two-model run completed 420 evaluations across 210
+images. The executable acceptance check recomputed every mask score and matched
+the published baseline within `1e-6`; a deliberately invalid guidance flag was
+rejected. All 8 Python unit tests, 18 project tests, and type checking passed.
+See the [acceptance evidence and repeatable commands](docs/experiments/m1-ai-acceptance.md#fresh-executable-acceptance-check).
+These checks verify the offline pipeline; AI-reviewed fade observations remain
+provisional, and live cutting guidance is not implemented.
 
 [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) ·
 [Market research](docs/research/market.md) ·
@@ -71,7 +79,7 @@ weekly availability and recruitment determine the real schedule.
 | Milestone | Deliverable | Evidence required | State |
 | --- | --- | --- | --- |
 | **M0 — Foundation** | Repo, research, contracts, conservative policy, projection, CI | Clean install, typecheck, tests, synthetic demo | Implemented |
-| **M1 — Vision feasibility** | Test hair perception on one fade and one back view | Licensed model/data, failure review, proceed-or-adjust decision | Baseline measured; [blocked on reviewed fade labels](docs/experiments/m1-data-review.md) |
+| **M1 — Vision feasibility** | Test hair perception on one fade and one back view | Licensed model/data, failure review, proceed-or-adjust decision | Complete — [AI-reviewed feasibility scope](docs/experiments/m1-ai-acceptance.md) |
 | **M2 — Live camera mirror** | Phone-to-screen video, pairing, view selection, recovery | Repeat pairing trials and reliable start/stop on declared devices | Planned |
 | **M3 — Four style previews** | Generate and choose one personalized preview for each supported fade | Four style IDs, clear photo consent, preview-to-style mapping | Planned |
 | **M4 — First guidance slice** | One style and one view; compare hair/fade zones | Expert-checked examples, zone error, uncertainty and failure report | Planned |
@@ -86,14 +94,14 @@ Every milestone has dependencies, acceptance criteria, and a fallback in
 
 | Step | Work | Gate to continue |
 | --- | --- | --- |
-| **M1a** | Define one fade, one back view, and how an expert marks the target | Written test and labeling guide |
+| **M1a** | Define one candidate fade/back view and provisional AI annotation rules | Written test and labeling guide |
 | **M1b** | Try a licensed, existing hair model on real examples | Review masks and failure cases |
-| **M1c** | Define the fade target with an experienced cutter | Reviewed examples and labels |
-| **M1d–e** | Measure against people not used for tuning; decide go, narrow, or stop | Report errors and uncertainty; do not infer fade quality from hair detection alone |
+| **M1c** | Describe candidate transitions with two AI reviews | Reviewed examples and labels |
+| **M1d–e** | Measure published hair masks; compare AI observations; decide go, narrow, or stop | Report errors and uncertainty; do not infer fade quality from hair detection alone |
 | **M4a–b** | Test a cautious area hint, then any trimmer directions separately | Each passes its own pre-set accuracy and false-advice checks |
 | **M5** | Repeat the checks for the remaining fades and camera views | Enable guidance only for passing style/view combinations |
 
-This work is planned. The target is four barber-named styles; it is not a claim
+M1 is complete within its revised exploratory scope; M4–M5 are planned. The target is four barber-named styles; it is not a claim
 that all four will pass. See the [roadmap](docs/roadmap.md) for full acceptance
 criteria.
 

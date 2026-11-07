@@ -21,13 +21,14 @@ not build previews for styles the camera cannot support.
 | **M6 — Human evaluation** | Test setup and guidance usability; measure errors, recovery, and performance | M5 | Predeclared protocol, consented participants, independent review, before/after evidence, and all failures reported | Reduce claims or guidance detail; do not treat user confidence as correctness |
 | **M7 — Reproducible release** | Clean setup, final report, short demo, architecture walkthrough | M0–M6 | Another person can reproduce checks and review the four-style evidence and limits | Publish a scoped result, including negative findings; no unsupported accuracy claims |
 
-M0 is complete. M1 has a measured segmentation baseline, but its remaining gates
-are [blocked on independently reviewed fade annotations](experiments/m1-data-review.md).
-The [offline feasibility experiment](experiments/m1-vision-feasibility.md)
-includes public-image model probes. M2–M7 are
-planned. A milestone is complete only when its
-acceptance evidence exists; a generated preview or passing synthetic test alone
-does not prove real haircut guidance.
+M0 and **M1 are complete within the revised exploratory scope**. The owner
+explicitly accepted AI-authored labels and separate AI review in place of human
+barber review for M1. See the [AI acceptance record](experiments/m1-ai-acceptance.md).
+This is a scope change, not a claim that the original expert-validation gates
+passed. The measured benchmark covers hair segmentation; the three AI-reviewed
+photos provide provisional appearance observations, not fade accuracy.
+M2–M7 remain planned. Guidance stays disabled; later guidance evaluation remains
+separate from this feasibility milestone.
 
 ## Computer-vision sub-milestones
 
@@ -37,11 +38,11 @@ hair segmentation as proof that the system can judge a fade.
 
 | Step | Work | Evidence to move on | If it fails |
 | --- | --- | --- | --- |
-| **M1a — Define the test** | Choose one candidate style and one back view; use its draft style profile, then have a barber define how to mark hair and fade regions | A barber-reviewed annotation guide and fixed test protocol | Narrow the question before collecting examples |
-| **M1b — Test hair finding** | Run an existing, license-checked model on consented rear-view examples | Masks and failure examples across declared lighting and hair conditions | Try a suitable alternative or stop the rear-view approach |
-| **M1c — Define one fade target** | With an experienced cutter, confirm the style profile's visible transition and mark it in the selected view | Reviewed labels with disagreements and ambiguous cases recorded | Revise the definition; do not force unclear labels |
-| **M1d — Measure a baseline** | Compare a simple profile/rule or existing model against the labels on people held out from tuning | Per-person and per-condition errors, plus uncertainty/abstention results | Improve the data or narrow the supported conditions; fine-tune only for a measured gap |
-| **M1e — Decide feasibility** | Review the results before building the rest of the feature | A written go, narrow, or stop decision for this style/view | Keep it unavailable if the evidence is weak |
+| **M1a — Define the test** | Choose a candidate low fade/back view and document the exploratory question | Fixed public benchmark protocol and provisional AI annotation rubric; complete | Exact style membership remains unverified |
+| **M1b — Test hair finding** | Run license-checked models on permitted public research images | Two models, 210-image benchmark, rear-view failure inspection; complete | No commercial reuse or participant consent implied |
+| **M1c — Describe candidate transitions** | AI-label visible transitions and obtain a separate AI review | Three original-image reviews with uncertainty and provenance; complete | Do not convert candidate observations into confirmed cutting defects |
+| **M1d — Measure a baseline** | Score segmentation against published masks; compare AI observations separately | Numerical mask results and qualitative review agreement; complete | No person-disjoint fade accuracy or independent ground truth claimed |
+| **M1e — Decide feasibility** | Record go, narrow, or stop | Narrow: proceed to mirror/prototype work, keep guidance disabled; complete | Validate actual fade assessment in the later guidance stages |
 | **M4a — Show one cautious hint** | For a style/view that passed M1, show “check this area” only when the result is confident | Held-out results meet thresholds set before final testing; uncertain cases hide the hint | Keep the plain mirror |
 | **M4b — Test directions separately** | Assess any trimmer direction using independently reviewed examples; do not infer correctness from a hair mask | Direction correctness and false-advice rate pass a separate predeclared gate | Do not show cutting directions |
 | **M5 — Repeat and unlock** | Run the same profile, labeling, evaluation, and hint gates for each remaining style and supported view | A pass record for each style/view combination | Leave failed combinations unavailable; the four-style goal does not mean all four are guaranteed feasible |
