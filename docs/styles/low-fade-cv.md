@@ -1,7 +1,7 @@
 # Low fade: CV and evaluation baseline
 
-**Status:** proposed experiment only. No model, training data, or pass result
-exists.
+**Status:** fade evaluation remains proposed. An [offline hair-mask runner](../experiments/m1-vision-feasibility.md)
+now exists; no trained fade-quality model, participant data, or pass result exists.
 
 ## Question
 

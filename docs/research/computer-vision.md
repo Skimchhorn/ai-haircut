@@ -2,6 +2,10 @@
 
 Research checked **October 19, 2026**. This document contains engineering recommendations and proposed experiments. It does not report implemented models, completed evaluations, or achieved performance.
 
+Implementation update, November 7, 2026: the [M1 offline experiment](../experiments/m1-vision-feasibility.md)
+can run a pretrained hair model locally. Synthetic execution is verified;
+rear-view accuracy and fade assessment remain unmeasured.
+
 The product goal is a photo-based preview followed by guidance for four styles:
 low taper, low fade, mid fade, and high fade. Build order starts with a CV
 feasibility experiment, then the live mirror, previews, and staged guidance.

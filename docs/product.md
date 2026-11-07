@@ -119,8 +119,10 @@ convincing image does not prove the vision system can guide that haircut.
 
 M0 has the repository foundation, product/research documents, TypeScript
 contracts, synthetic guidance and geometry checks, CI, and a runnable synthetic
-demo. There is **no live mirror, phone pairing, preview generator, vision model,
-haircut dataset, or validated cutting guidance** yet. Accuracy and latency have
+demo. M1 now includes an [offline hair-mask experiment](experiments/m1-vision-feasibility.md)
+with a pretrained model and synthetic execution check. There is **no live mirror,
+phone pairing, preview generator, live vision integration, haircut dataset, or
+validated cutting guidance** yet. Real rear-view accuracy and live latency have
 not been measured.
 
 See the [roadmap](roadmap.md), [architecture](architecture.md), and

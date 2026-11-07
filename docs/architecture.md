@@ -176,7 +176,8 @@ consented data transfer with provider-specific deletion behavior.
 - `apps/server/`: future signaling and consent-based generation proxy.
 - `packages/shared/`: implemented public types.
 - `packages/guidance/`: implemented policy and projection helper.
-- `packages/computer-vision/`: future model adapters; no model downloaded.
+- `packages/computer-vision/`: offline M1 hair-mask experiment; live adapters
+  remain planned. Pretrained weights are stored locally and excluded from Git.
 - `packages/generative-ai/`: future preview adapter; no API integration.
 - `tests/`: synthetic policy/geometry regressions.
 - `scripts/`: runnable synthetic demo.

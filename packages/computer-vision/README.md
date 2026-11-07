@@ -1,4 +1,8 @@
-# Computer vision — planned
+# Computer vision — feasibility experiment in progress
+
+The [M1 offline hair-mask runner and protocol](../../docs/experiments/m1-vision-feasibility.md)
+are available. Real rear-view accuracy is unmeasured; the application adapter
+and guidance remain planned.
 
 M1 tests whether available hair/head perception can support a fade check on one
 view. This feasibility test must not be confused with validated guidance. M4
