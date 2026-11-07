@@ -3,8 +3,9 @@
 Research checked **October 19, 2026**. This document contains engineering recommendations and proposed experiments. It does not report implemented models, completed evaluations, or achieved performance.
 
 Implementation update, November 7, 2026: the [M1 offline experiment](../experiments/m1-vision-feasibility.md)
-can run a pretrained hair model locally. Synthetic execution is verified;
-rear-view accuracy and fade assessment remain unmeasured.
+can run two pretrained hair models locally. The [public benchmark](../experiments/m1-figaro-results.md)
+measures hair-mask overlap on 210 images, including four selected rear views;
+fade assessment and real-time guidance remain unvalidated.
 
 The product goal is a photo-based preview followed by guidance for four styles:
 low taper, low fade, mid fade, and high fade. Build order starts with a CV

@@ -4,6 +4,11 @@
 measured live-performance result yet.** Synthetic checks verify code behavior,
 not model accuracy, human usefulness, or physical cutting safety.
 
+An [offline public-data hair-mask benchmark](experiments/m1-figaro-results.md)
+now reports measured segmentation overlap. It has unknown subject independence
+and no fade-quality labels, so it does not satisfy the participant study or
+style-specific guidance gates below.
+
 This document owns the shared metric definitions. Research documents provide
 extended experiment proposals; reconcile them here before data collection.
 

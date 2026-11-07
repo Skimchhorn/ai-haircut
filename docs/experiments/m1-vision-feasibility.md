@@ -1,9 +1,18 @@
 # M1: rear-view low-fade feasibility
 
-**Status: in progress; awaiting consented images and barber review.**
+**Status: in progress; public mask benchmark run, reviewed fade labels missing.**
 The offline mask runner is implemented. M1 is not complete and no style/view
 has passed. A successful synthetic smoke run only establishes that the model
 can execute on this computer.
+
+The user has requested online sources rather than supplying photos. A
+[two-model comparison on three publicly licensed photos](m1-public-results.md)
+now records real-image outputs and failures. Those probes do not establish the
+selected low-fade/back-view target or replace independent annotations.
+
+The [210-image Figaro1k benchmark](m1-figaro-results.md) now supplies published
+hair-region reference masks and a measured comparison of both models. It still
+does not supply independently reviewed fade-zone or advice labels.
 
 ## Experiment question and fixed scope
 
@@ -30,14 +39,22 @@ application's guidance policy.
   SHA-256: `2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84`.
   The runner rejects a different artifact so a person/background model cannot
   silently be reported as a hair model.
-- No participant images or reviewed annotations are present. No data license
+- No recruited participant images or reviewed fade annotations are present. No data license
   or participant consent is implied by the model's license.
 - [Figaro1k's authors](https://www.michelesvanera.org/figaro-1k/) describe web-collected
   images for nonprofit scientific experiments. Its texture categories do not
   supply the required barber-confirmed low-fade labels or participant consent.
-  It was investigated but not downloaded or used for this milestone.
+  After the user requested online-only sourcing, the authors' archive was used
+  for the local nonprofit research benchmark linked above. It is not a source
+  of consented study participants or commercial training permissions.
 
 ## Annotation and acquisition draft — requires barber approval
+
+The recruitment plan below is retained as the original study design, not a
+request for the user to supply photos. Current work uses licensed online
+research probes. A future online dataset must document its reuse basis,
+annotation provenance and grouping/split limitations before supplying accuracy
+evidence; licensing alone does not establish consent or label quality.
 
 Use the [low-fade profile](../styles/low-fade.md) to agree on the target's
 coverage, shortest finish and transition shape. Have a barber resolve its
@@ -113,12 +130,12 @@ TypeScript CI. This evidence verifies the runner only.
 | Step | Evidence now | Still required |
 | --- | --- | --- |
 | M1a | Candidate, scope and draft protocol recorded | Barber-reviewed guide and frozen acceptance thresholds |
-| M1b | Model license reviewed; offline runner implemented | Real rear-view masks and failure inspection under declared conditions |
+| M1b | Two models, three public probes and 210 published test images; rear failures inspected | Verified low-fade rear-view data in the declared operating conditions |
 | M1c | Existing style profile linked | Expert-confirmed fade regions and labels |
-| M1d | Optional mask IoU and reproducibility record implemented | Person-disjoint real evaluation; fade-zone baseline and uncertainty results |
+| M1d | Published-mask IoU measured on 210 images including a fixed four-image rear subset | Person-disjoint target evaluation; fade-zone baseline and uncertainty results |
 | M1e | **Hold: insufficient evidence** | Review actual results and decide go, narrow or stop |
 
-This hold is caused by missing evidence, not an observed failure of the model.
+The hold reflects missing target evidence and the failures in the public probes.
 Do not replace those inputs with generated people, guessed barber labels or a
 passing blank-image smoke check. M1 remains open until its acceptance evidence
 exists. No live mirror, image generator or guidance model has been implemented.

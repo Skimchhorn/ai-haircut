@@ -1,0 +1,2643 @@
+{
+  "archive_sha256": "be855b022948c21ea001892a91a7ec069a952875617c7d3102a2eb9484bb2227",
+  "mediapipe": "1.2.2",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "pillow": "12.0.0",
+  "script_sha256": "9b7facef8173c175596951babcfd8f11f9e4a36293d5cfec93295108d42e489d",
+  "mask_code_sha256": "37fcc080ac16d47cccb28adca64d21f10fd0edb630c14654c3646017bc1598dd",
+  "scope": "Published test split; no training; subject independence and pretraining overlap unknown",
+  "guidance_enabled": false,
+  "models": {
+    "hair": {
+      "sha256": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+      "all_test": {
+        "images": 210,
+        "defined_iou": 210,
+        "mean_iou": 0.8329819860900188,
+        "median_iou": 0.91083648306207
+      },
+      "short_hair": {
+        "images": 30,
+        "defined_iou": 30,
+        "mean_iou": 0.8964066947228956,
+        "median_iou": 0.9208010617752016
+      },
+      "rear_subset": {
+        "images": 4,
+        "defined_iou": 4,
+        "mean_iou": 0.842261407952176,
+        "median_iou": 0.8613204514358661
+      },
+      "worst_five": [
+        {
+          "frame": "Frame00631",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00638",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00642",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00643",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00645",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        }
+      ],
+      "images": [
+        {
+          "frame": "Frame00010",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9745054308965235
+        },
+        {
+          "frame": "Frame00013",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9220430579193936
+        },
+        {
+          "frame": "Frame00018",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.977802118976765
+        },
+        {
+          "frame": "Frame00024",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9354811973990551
+        },
+        {
+          "frame": "Frame00030",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.95088512180905
+        },
+        {
+          "frame": "Frame00032",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9536566134437217
+        },
+        {
+          "frame": "Frame00048",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9774173818949237
+        },
+        {
+          "frame": "Frame00050",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9444662776988422
+        },
+        {
+          "frame": "Frame00052",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.2861029738529489
+        },
+        {
+          "frame": "Frame00060",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7205447932902843
+        },
+        {
+          "frame": "Frame00063",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9773663509204739
+        },
+        {
+          "frame": "Frame00064",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9630035395246924
+        },
+        {
+          "frame": "Frame00069",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9637428172997993
+        },
+        {
+          "frame": "Frame00079",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9098324431480991
+        },
+        {
+          "frame": "Frame00084",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8827606398820792
+        },
+        {
+          "frame": "Frame00089",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9425951819465603
+        },
+        {
+          "frame": "Frame00090",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9103314028937225
+        },
+        {
+          "frame": "Frame00096",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.865251503152955
+        },
+        {
+          "frame": "Frame00098",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9484498012162735
+        },
+        {
+          "frame": "Frame00102",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9770728233724814
+        },
+        {
+          "frame": "Frame00105",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.972316766485209
+        },
+        {
+          "frame": "Frame00112",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8247124067125716
+        },
+        {
+          "frame": "Frame00113",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9487815711681906
+        },
+        {
+          "frame": "Frame00114",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9410549252385604
+        },
+        {
+          "frame": "Frame00115",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9659810569971418
+        },
+        {
+          "frame": "Frame00128",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9185815958090706
+        },
+        {
+          "frame": "Frame00129",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9241031804733728
+        },
+        {
+          "frame": "Frame00134",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8936439011105395
+        },
+        {
+          "frame": "Frame00135",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8102801389474819
+        },
+        {
+          "frame": "Frame00138",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7198833125308409
+        },
+        {
+          "frame": "Frame00151",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9577004339881224
+        },
+        {
+          "frame": "Frame00153",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9299514839071419
+        },
+        {
+          "frame": "Frame00154",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9240907013049741
+        },
+        {
+          "frame": "Frame00164",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7214322995830202
+        },
+        {
+          "frame": "Frame00165",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9720077943490969
+        },
+        {
+          "frame": "Frame00168",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9354100433686873
+        },
+        {
+          "frame": "Frame00172",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9322133291069022
+        },
+        {
+          "frame": "Frame00178",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9044288697797829
+        },
+        {
+          "frame": "Frame00182",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9601342797721313
+        },
+        {
+          "frame": "Frame00186",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9140793552798412
+        },
+        {
+          "frame": "Frame00187",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9438222862501529
+        },
+        {
+          "frame": "Frame00202",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.938000408496732
+        },
+        {
+          "frame": "Frame00203",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9725526493206723
+        },
+        {
+          "frame": "Frame00207",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9782667823699309
+        },
+        {
+          "frame": "Frame00216",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9453144861951492
+        },
+        {
+          "frame": "Frame00232",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9399234958634392
+        },
+        {
+          "frame": "Frame00238",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9353322269517336
+        },
+        {
+          "frame": "Frame00246",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7674431100722711
+        },
+        {
+          "frame": "Frame00247",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.962173818426415
+        },
+        {
+          "frame": "Frame00251",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9380372283403177
+        },
+        {
+          "frame": "Frame00252",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8968975479889274
+        },
+        {
+          "frame": "Frame00259",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9275652008376166
+        },
+        {
+          "frame": "Frame00262",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9235139788472575
+        },
+        {
+          "frame": "Frame00263",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9614766651946368
+        },
+        {
+          "frame": "Frame00265",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9170850667049204
+        },
+        {
+          "frame": "Frame00267",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9044478527607362
+        },
+        {
+          "frame": "Frame00281",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8259282534497876
+        },
+        {
+          "frame": "Frame00282",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9406599034471331
+        },
+        {
+          "frame": "Frame00285",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9130544783229168
+        },
+        {
+          "frame": "Frame00293",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9460504535969173
+        },
+        {
+          "frame": "Frame00303",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7896316792398653
+        },
+        {
+          "frame": "Frame00308",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9302856042723453
+        },
+        {
+          "frame": "Frame00314",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.955558199992677
+        },
+        {
+          "frame": "Frame00319",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9230854583602324
+        },
+        {
+          "frame": "Frame00321",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9216810342773545
+        },
+        {
+          "frame": "Frame00328",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9243789727155226
+        },
+        {
+          "frame": "Frame00333",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8676272508152559
+        },
+        {
+          "frame": "Frame00347",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9392685462536928
+        },
+        {
+          "frame": "Frame00353",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9330125141457091
+        },
+        {
+          "frame": "Frame00358",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8304826692581795
+        },
+        {
+          "frame": "Frame00361",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9400337254824618
+        },
+        {
+          "frame": "Frame00363",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9651096491228071
+        },
+        {
+          "frame": "Frame00365",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8917643737839118
+        },
+        {
+          "frame": "Frame00367",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9377191733847487
+        },
+        {
+          "frame": "Frame00373",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9626206237352938
+        },
+        {
+          "frame": "Frame00374",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8979095015124519
+        },
+        {
+          "frame": "Frame00381",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.899009172179337
+        },
+        {
+          "frame": "Frame00387",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9579235459036091
+        },
+        {
+          "frame": "Frame00391",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8423241709325617
+        },
+        {
+          "frame": "Frame00401",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9148051538318526
+        },
+        {
+          "frame": "Frame00404",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9190161404679484
+        },
+        {
+          "frame": "Frame00408",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8980837275871666
+        },
+        {
+          "frame": "Frame00409",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9113415632304175
+        },
+        {
+          "frame": "Frame00416",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9398109355268903
+        },
+        {
+          "frame": "Frame00431",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8499559820262668
+        },
+        {
+          "frame": "Frame00432",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9509130633052687
+        },
+        {
+          "frame": "Frame00433",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9030227155084205
+        },
+        {
+          "frame": "Frame00435",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8321707897921736
+        },
+        {
+          "frame": "Frame00442",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8986041913442382
+        },
+        {
+          "frame": "Frame00450",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.859692978665408
+        },
+        {
+          "frame": "Frame00454",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9578048807457125
+        },
+        {
+          "frame": "Frame00457",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9255378631335845
+        },
+        {
+          "frame": "Frame00458",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8987195703023477
+        },
+        {
+          "frame": "Frame00459",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8287434118494864
+        },
+        {
+          "frame": "Frame00463",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9564800593000174
+        },
+        {
+          "frame": "Frame00469",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9382620906339038
+        },
+        {
+          "frame": "Frame00471",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9309343894939809
+        },
+        {
+          "frame": "Frame00483",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9398163910505837
+        },
+        {
+          "frame": "Frame00491",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9220535651686181
+        },
+        {
+          "frame": "Frame00498",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8933370240025308
+        },
+        {
+          "frame": "Frame00503",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7953343748122333
+        },
+        {
+          "frame": "Frame00512",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.814220090247571
+        },
+        {
+          "frame": "Frame00518",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8681820691870943
+        },
+        {
+          "frame": "Frame00520",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9301698571043407
+        },
+        {
+          "frame": "Frame00523",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9394031005877089
+        },
+        {
+          "frame": "Frame00524",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9598692091671412
+        },
+        {
+          "frame": "Frame00526",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9402442213364819
+        },
+        {
+          "frame": "Frame00531",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9255659677120059
+        },
+        {
+          "frame": "Frame00534",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9341825478431881
+        },
+        {
+          "frame": "Frame00551",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9165866498907357
+        },
+        {
+          "frame": "Frame00558",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7824988975249435
+        },
+        {
+          "frame": "Frame00559",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9415219810075814
+        },
+        {
+          "frame": "Frame00563",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9629149425857801
+        },
+        {
+          "frame": "Frame00579",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9590253169961149
+        },
+        {
+          "frame": "Frame00583",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9488730903040388
+        },
+        {
+          "frame": "Frame00584",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9030312598673824
+        },
+        {
+          "frame": "Frame00587",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.5944563814696097
+        },
+        {
+          "frame": "Frame00594",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8848669787546891
+        },
+        {
+          "frame": "Frame00596",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8666969401261824
+        },
+        {
+          "frame": "Frame00599",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9328863081247983
+        },
+        {
+          "frame": "Frame00601",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.014576191348493969
+        },
+        {
+          "frame": "Frame00605",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.10213728326643712
+        },
+        {
+          "frame": "Frame00616",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7948009084799973
+        },
+        {
+          "frame": "Frame00617",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.43627909327537845
+        },
+        {
+          "frame": "Frame00622",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9506439833725359
+        },
+        {
+          "frame": "Frame00627",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.177676157415134
+        },
+        {
+          "frame": "Frame00631",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00638",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00640",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0014426398791219637
+        },
+        {
+          "frame": "Frame00642",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00643",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00645",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00650",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.12976050081133564
+        },
+        {
+          "frame": "Frame00666",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7266450333513611
+        },
+        {
+          "frame": "Frame00668",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8752985802342121
+        },
+        {
+          "frame": "Frame00680",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9131815929822517
+        },
+        {
+          "frame": "Frame00681",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9572988150858102
+        },
+        {
+          "frame": "Frame00685",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9552614641086733
+        },
+        {
+          "frame": "Frame00694",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8697157403478999
+        },
+        {
+          "frame": "Frame00695",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9664350669255134
+        },
+        {
+          "frame": "Frame00699",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9019183750235095
+        },
+        {
+          "frame": "Frame00701",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8502490942028985
+        },
+        {
+          "frame": "Frame00714",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.90924219544516
+        },
+        {
+          "frame": "Frame00715",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9328151685748625
+        },
+        {
+          "frame": "Frame00720",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9341564574373318
+        },
+        {
+          "frame": "Frame00729",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.5567930014217464
+        },
+        {
+          "frame": "Frame00730",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.32771009394706363
+        },
+        {
+          "frame": "Frame00741",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8222308471463597
+        },
+        {
+          "frame": "Frame00742",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7364673185202252
+        },
+        {
+          "frame": "Frame00744",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8535986510605149
+        },
+        {
+          "frame": "Frame00762",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7262457412683548
+        },
+        {
+          "frame": "Frame00767",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9146346286957382
+        },
+        {
+          "frame": "Frame00769",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8136711918047805
+        },
+        {
+          "frame": "Frame00772",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8522332777519613
+        },
+        {
+          "frame": "Frame00782",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.6001347264622837
+        },
+        {
+          "frame": "Frame00785",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.728802066316938
+        },
+        {
+          "frame": "Frame00792",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8678467953978329
+        },
+        {
+          "frame": "Frame00794",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.44374933192310506
+        },
+        {
+          "frame": "Frame00795",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8886632546777469
+        },
+        {
+          "frame": "Frame00798",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8501622168501233
+        },
+        {
+          "frame": "Frame00801",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8377952255989164
+        },
+        {
+          "frame": "Frame00802",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.820714886592702
+        },
+        {
+          "frame": "Frame00817",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9073981799585639
+        },
+        {
+          "frame": "Frame00819",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8154652217152217
+        },
+        {
+          "frame": "Frame00822",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8873180399010027
+        },
+        {
+          "frame": "Frame00826",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8794684763707431
+        },
+        {
+          "frame": "Frame00827",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.650234505017903
+        },
+        {
+          "frame": "Frame00832",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8076883000703973
+        },
+        {
+          "frame": "Frame00850",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8998464177213771
+        },
+        {
+          "frame": "Frame00856",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.10064906498094768
+        },
+        {
+          "frame": "Frame00858",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8544725775017951
+        },
+        {
+          "frame": "Frame00862",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.6378165244898877
+        },
+        {
+          "frame": "Frame00869",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.6529944974613892
+        },
+        {
+          "frame": "Frame00877",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7513227181741007
+        },
+        {
+          "frame": "Frame00883",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8944930285743987
+        },
+        {
+          "frame": "Frame00888",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.6271647580473831
+        },
+        {
+          "frame": "Frame00889",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7994353995706032
+        },
+        {
+          "frame": "Frame00892",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.5076377599084184
+        },
+        {
+          "frame": "Frame00897",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9160027901171115
+        },
+        {
+          "frame": "Frame00900",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.6929130337581042
+        },
+        {
+          "frame": "Frame00903",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8393226104345631
+        },
+        {
+          "frame": "Frame00906",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9585946847467459
+        },
+        {
+          "frame": "Frame00912",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8717979661964317
+        },
+        {
+          "frame": "Frame00929",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9573330431876647
+        },
+        {
+          "frame": "Frame00935",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.9817045722492551
+        },
+        {
+          "frame": "Frame00960",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.6647001566877166
+        },
+        {
+          "frame": "Frame00962",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8992207467387822
+        },
+        {
+          "frame": "Frame00964",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8630869878582913
+        },
+        {
+          "frame": "Frame00967",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.903056938463307
+        },
+        {
+          "frame": "Frame00969",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9220670631842083
+        },
+        {
+          "frame": "Frame00971",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8523245214220602
+        },
+        {
+          "frame": "Frame00974",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.8370046579931621
+        },
+        {
+          "frame": "Frame00975",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.8856362448785702
+        },
+        {
+          "frame": "Frame00977",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8781449798721288
+        },
+        {
+          "frame": "Frame00983",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9474459522849407
+        },
+        {
+          "frame": "Frame00990",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8942410069206784
+        },
+        {
+          "frame": "Frame00991",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9086068891087328
+        },
+        {
+          "frame": "Frame00997",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9250841095017176
+        },
+        {
+          "frame": "Frame00998",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.7920296528488815
+        },
+        {
+          "frame": "Frame01005",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9459403368770586
+        },
+        {
+          "frame": "Frame01010",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.931187183272064
+        },
+        {
+          "frame": "Frame01013",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9195350603661949
+        },
+        {
+          "frame": "Frame01018",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.923608812110633
+        },
+        {
+          "frame": "Frame01026",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.977730297425431
+        },
+        {
+          "frame": "Frame01033",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9338473088473088
+        },
+        {
+          "frame": "Frame01034",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9379327294431571
+        },
+        {
+          "frame": "Frame01037",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9573392987321145
+        },
+        {
+          "frame": "Frame01039",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9694659625619002
+        },
+        {
+          "frame": "Frame01042",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9660975326034975
+        },
+        {
+          "frame": "Frame01050",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.6481135348696655
+        }
+      ]
+    },
+    "multiclass": {
+      "sha256": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+      "all_test": {
+        "images": 210,
+        "defined_iou": 210,
+        "mean_iou": 0.864191039777826,
+        "median_iou": 0.9346546660245552
+      },
+      "short_hair": {
+        "images": 30,
+        "defined_iou": 30,
+        "mean_iou": 0.8952087181758906,
+        "median_iou": 0.9392262264048248
+      },
+      "rear_subset": {
+        "images": 4,
+        "defined_iou": 4,
+        "mean_iou": 0.8586996191176275,
+        "median_iou": 0.8506236041399173
+      },
+      "worst_five": [
+        {
+          "frame": "Frame00454",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00638",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00900",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00650",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0012634238787113076
+        },
+        {
+          "frame": "Frame00850",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.004191818599662938
+        }
+      ],
+      "images": [
+        {
+          "frame": "Frame00010",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9784468771881885
+        },
+        {
+          "frame": "Frame00013",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.05746673509035592
+        },
+        {
+          "frame": "Frame00018",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9711462602705458
+        },
+        {
+          "frame": "Frame00024",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9592903569032915
+        },
+        {
+          "frame": "Frame00030",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.970100430870612
+        },
+        {
+          "frame": "Frame00032",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9716016922346987
+        },
+        {
+          "frame": "Frame00048",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9797161199921856
+        },
+        {
+          "frame": "Frame00050",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9681253321342436
+        },
+        {
+          "frame": "Frame00052",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8902078698553949
+        },
+        {
+          "frame": "Frame00060",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9506301983131313
+        },
+        {
+          "frame": "Frame00063",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9729301572617947
+        },
+        {
+          "frame": "Frame00064",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9776743012707989
+        },
+        {
+          "frame": "Frame00069",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9769947781953052
+        },
+        {
+          "frame": "Frame00079",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9340556780771566
+        },
+        {
+          "frame": "Frame00084",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8976959126534135
+        },
+        {
+          "frame": "Frame00089",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9441644668426525
+        },
+        {
+          "frame": "Frame00090",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9285548327137546
+        },
+        {
+          "frame": "Frame00096",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7057811621959471
+        },
+        {
+          "frame": "Frame00098",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.971320291689641
+        },
+        {
+          "frame": "Frame00102",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9496129255892775
+        },
+        {
+          "frame": "Frame00105",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8787567820202801
+        },
+        {
+          "frame": "Frame00112",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9071205060238658
+        },
+        {
+          "frame": "Frame00113",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9568253318668951
+        },
+        {
+          "frame": "Frame00114",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9562053428350583
+        },
+        {
+          "frame": "Frame00115",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.977632392429709
+        },
+        {
+          "frame": "Frame00128",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9656707069153087
+        },
+        {
+          "frame": "Frame00129",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9659674961428882
+        },
+        {
+          "frame": "Frame00134",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9194552322179071
+        },
+        {
+          "frame": "Frame00135",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7864065103787474
+        },
+        {
+          "frame": "Frame00138",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8582366691064617
+        },
+        {
+          "frame": "Frame00151",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9559506613419435
+        },
+        {
+          "frame": "Frame00153",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9403703674849446
+        },
+        {
+          "frame": "Frame00154",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9562486519132047
+        },
+        {
+          "frame": "Frame00164",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9406209843707976
+        },
+        {
+          "frame": "Frame00165",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9594823359635896
+        },
+        {
+          "frame": "Frame00168",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9566394920077224
+        },
+        {
+          "frame": "Frame00172",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9485122005964024
+        },
+        {
+          "frame": "Frame00178",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.941006272809339
+        },
+        {
+          "frame": "Frame00182",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9665099286221711
+        },
+        {
+          "frame": "Frame00186",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.938457067942532
+        },
+        {
+          "frame": "Frame00187",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9553289816516277
+        },
+        {
+          "frame": "Frame00202",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9525558363852066
+        },
+        {
+          "frame": "Frame00203",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9814477162913666
+        },
+        {
+          "frame": "Frame00207",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9818909571367505
+        },
+        {
+          "frame": "Frame00216",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9478474447367436
+        },
+        {
+          "frame": "Frame00232",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8983667076854234
+        },
+        {
+          "frame": "Frame00238",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9307033236041804
+        },
+        {
+          "frame": "Frame00246",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7042259297537609
+        },
+        {
+          "frame": "Frame00247",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9701286265683459
+        },
+        {
+          "frame": "Frame00251",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.936659047997615
+        },
+        {
+          "frame": "Frame00252",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9397798612721954
+        },
+        {
+          "frame": "Frame00259",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9615928301487628
+        },
+        {
+          "frame": "Frame00262",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8712872109736542
+        },
+        {
+          "frame": "Frame00263",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9663163669728242
+        },
+        {
+          "frame": "Frame00265",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.975578999423061
+        },
+        {
+          "frame": "Frame00267",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.918443332162758
+        },
+        {
+          "frame": "Frame00281",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8671793355023169
+        },
+        {
+          "frame": "Frame00282",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9525965863484227
+        },
+        {
+          "frame": "Frame00285",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9255335464766467
+        },
+        {
+          "frame": "Frame00293",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9482408967542099
+        },
+        {
+          "frame": "Frame00303",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9566997583323191
+        },
+        {
+          "frame": "Frame00308",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9174658603034828
+        },
+        {
+          "frame": "Frame00314",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.6729442579407533
+        },
+        {
+          "frame": "Frame00319",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9411270315427067
+        },
+        {
+          "frame": "Frame00321",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9375958144048607
+        },
+        {
+          "frame": "Frame00328",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9472374404697963
+        },
+        {
+          "frame": "Frame00333",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8760366452674145
+        },
+        {
+          "frame": "Frame00347",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9270459968649847
+        },
+        {
+          "frame": "Frame00353",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9454262580666367
+        },
+        {
+          "frame": "Frame00358",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8501686413560494
+        },
+        {
+          "frame": "Frame00361",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.971234117073462
+        },
+        {
+          "frame": "Frame00363",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9670212649167298
+        },
+        {
+          "frame": "Frame00365",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.898735454701424
+        },
+        {
+          "frame": "Frame00367",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9455456526561664
+        },
+        {
+          "frame": "Frame00373",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9554930610747692
+        },
+        {
+          "frame": "Frame00374",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9281663715321696
+        },
+        {
+          "frame": "Frame00381",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9166303684989981
+        },
+        {
+          "frame": "Frame00387",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9642593429361782
+        },
+        {
+          "frame": "Frame00391",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9349766987216994
+        },
+        {
+          "frame": "Frame00401",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9296497923448198
+        },
+        {
+          "frame": "Frame00404",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9166692329011794
+        },
+        {
+          "frame": "Frame00408",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9170169532043748
+        },
+        {
+          "frame": "Frame00409",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.932247693232611
+        },
+        {
+          "frame": "Frame00416",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8949183200497428
+        },
+        {
+          "frame": "Frame00431",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9077335922614198
+        },
+        {
+          "frame": "Frame00432",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9360320078520113
+        },
+        {
+          "frame": "Frame00433",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.916114034455417
+        },
+        {
+          "frame": "Frame00435",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8925324551476852
+        },
+        {
+          "frame": "Frame00442",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9374474841834717
+        },
+        {
+          "frame": "Frame00450",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9042160969943751
+        },
+        {
+          "frame": "Frame00454",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00457",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9558847615303984
+        },
+        {
+          "frame": "Frame00458",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.935572536060407
+        },
+        {
+          "frame": "Frame00459",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9430153997131426
+        },
+        {
+          "frame": "Frame00463",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9420122954669599
+        },
+        {
+          "frame": "Frame00469",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.930021316023437
+        },
+        {
+          "frame": "Frame00471",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9487592347035423
+        },
+        {
+          "frame": "Frame00483",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9534849614411596
+        },
+        {
+          "frame": "Frame00491",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.948806678320431
+        },
+        {
+          "frame": "Frame00498",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8892826814429352
+        },
+        {
+          "frame": "Frame00503",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9550813176548576
+        },
+        {
+          "frame": "Frame00512",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9478524190036358
+        },
+        {
+          "frame": "Frame00518",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9247526398935728
+        },
+        {
+          "frame": "Frame00520",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9420416631186184
+        },
+        {
+          "frame": "Frame00523",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.35398903016704064
+        },
+        {
+          "frame": "Frame00524",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9681975685675691
+        },
+        {
+          "frame": "Frame00526",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9391968437814414
+        },
+        {
+          "frame": "Frame00531",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.963620384610937
+        },
+        {
+          "frame": "Frame00534",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.953890172774293
+        },
+        {
+          "frame": "Frame00551",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.924000276142973
+        },
+        {
+          "frame": "Frame00558",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9040155948605617
+        },
+        {
+          "frame": "Frame00559",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9510236506031379
+        },
+        {
+          "frame": "Frame00563",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.973809168655529
+        },
+        {
+          "frame": "Frame00579",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9427671693208357
+        },
+        {
+          "frame": "Frame00583",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9156228316838915
+        },
+        {
+          "frame": "Frame00584",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9078394258448677
+        },
+        {
+          "frame": "Frame00587",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8549503871689451
+        },
+        {
+          "frame": "Frame00594",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9245723387408621
+        },
+        {
+          "frame": "Frame00596",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9101803750741956
+        },
+        {
+          "frame": "Frame00599",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9594162506370102
+        },
+        {
+          "frame": "Frame00601",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9315441992716225
+        },
+        {
+          "frame": "Frame00605",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8856238082266412
+        },
+        {
+          "frame": "Frame00616",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.04548866018512927
+        },
+        {
+          "frame": "Frame00617",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9338662849800347
+        },
+        {
+          "frame": "Frame00622",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.969556897612939
+        },
+        {
+          "frame": "Frame00627",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9516971020901117
+        },
+        {
+          "frame": "Frame00631",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.030109424913889387
+        },
+        {
+          "frame": "Frame00638",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00640",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9362361491984929
+        },
+        {
+          "frame": "Frame00642",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9845018450184502
+        },
+        {
+          "frame": "Frame00643",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9202057868931703
+        },
+        {
+          "frame": "Frame00645",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.644989498949895
+        },
+        {
+          "frame": "Frame00650",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0012634238787113076
+        },
+        {
+          "frame": "Frame00666",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9068688459356717
+        },
+        {
+          "frame": "Frame00668",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9230098910280021
+        },
+        {
+          "frame": "Frame00680",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9551690990124967
+        },
+        {
+          "frame": "Frame00681",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9470888009759101
+        },
+        {
+          "frame": "Frame00685",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9682065495189522
+        },
+        {
+          "frame": "Frame00694",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9509805652150889
+        },
+        {
+          "frame": "Frame00695",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.975780054520212
+        },
+        {
+          "frame": "Frame00699",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9710237873134329
+        },
+        {
+          "frame": "Frame00701",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9085858773658573
+        },
+        {
+          "frame": "Frame00714",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9331730588633034
+        },
+        {
+          "frame": "Frame00715",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9458863935763127
+        },
+        {
+          "frame": "Frame00720",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9404390503728504
+        },
+        {
+          "frame": "Frame00729",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9226447560276141
+        },
+        {
+          "frame": "Frame00730",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.13541723711159545
+        },
+        {
+          "frame": "Frame00741",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9039837394718027
+        },
+        {
+          "frame": "Frame00742",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8655000106016807
+        },
+        {
+          "frame": "Frame00744",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9636726506667742
+        },
+        {
+          "frame": "Frame00762",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7802384375812433
+        },
+        {
+          "frame": "Frame00767",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9433599738364369
+        },
+        {
+          "frame": "Frame00769",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8541206769683591
+        },
+        {
+          "frame": "Frame00772",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9051607357744542
+        },
+        {
+          "frame": "Frame00782",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9059412723859634
+        },
+        {
+          "frame": "Frame00785",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.789095262870862
+        },
+        {
+          "frame": "Frame00792",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7392772322852788
+        },
+        {
+          "frame": "Frame00794",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.112109731969373
+        },
+        {
+          "frame": "Frame00795",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9311152906915015
+        },
+        {
+          "frame": "Frame00798",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8879424174733185
+        },
+        {
+          "frame": "Frame00801",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8791389398960346
+        },
+        {
+          "frame": "Frame00802",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9077781570472389
+        },
+        {
+          "frame": "Frame00817",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8857264957264958
+        },
+        {
+          "frame": "Frame00819",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.04131261115696235
+        },
+        {
+          "frame": "Frame00822",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9167973634409785
+        },
+        {
+          "frame": "Frame00826",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9230299328039095
+        },
+        {
+          "frame": "Frame00827",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9251636575907934
+        },
+        {
+          "frame": "Frame00832",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8853796559432617
+        },
+        {
+          "frame": "Frame00850",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.004191818599662938
+        },
+        {
+          "frame": "Frame00856",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.961707370387298
+        },
+        {
+          "frame": "Frame00858",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8806765000161378
+        },
+        {
+          "frame": "Frame00862",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8418955042527339
+        },
+        {
+          "frame": "Frame00869",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9609259173843427
+        },
+        {
+          "frame": "Frame00877",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8500187929090389
+        },
+        {
+          "frame": "Frame00883",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.014186133496548676
+        },
+        {
+          "frame": "Frame00888",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.7505964207877567
+        },
+        {
+          "frame": "Frame00889",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.8466160900162203
+        },
+        {
+          "frame": "Frame00892",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.6936844214156921
+        },
+        {
+          "frame": "Frame00897",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.9348146220892416
+        },
+        {
+          "frame": "Frame00900",
+          "short_hair": false,
+          "rear_subset": false,
+          "hair_iou": 0.0
+        },
+        {
+          "frame": "Frame00903",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9037896838408347
+        },
+        {
+          "frame": "Frame00906",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8946843190739139
+        },
+        {
+          "frame": "Frame00912",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.973917932132299
+        },
+        {
+          "frame": "Frame00929",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.969299420584926
+        },
+        {
+          "frame": "Frame00935",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.9776017832838572
+        },
+        {
+          "frame": "Frame00960",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.7834752118623826
+        },
+        {
+          "frame": "Frame00962",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9267850481235544
+        },
+        {
+          "frame": "Frame00964",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9033729561196833
+        },
+        {
+          "frame": "Frame00967",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8653485497069138
+        },
+        {
+          "frame": "Frame00969",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.943957742849781
+        },
+        {
+          "frame": "Frame00971",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9316354423628241
+        },
+        {
+          "frame": "Frame00974",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.9177719964174521
+        },
+        {
+          "frame": "Frame00975",
+          "short_hair": true,
+          "rear_subset": true,
+          "hair_iou": 0.7559494849068178
+        },
+        {
+          "frame": "Frame00977",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9516143102997042
+        },
+        {
+          "frame": "Frame00983",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9614476084973282
+        },
+        {
+          "frame": "Frame00990",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9344947099598686
+        },
+        {
+          "frame": "Frame00991",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9588144977434514
+        },
+        {
+          "frame": "Frame00997",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9484081026156502
+        },
+        {
+          "frame": "Frame00998",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8574203434826951
+        },
+        {
+          "frame": "Frame01005",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9503392782081307
+        },
+        {
+          "frame": "Frame01010",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9571623288115791
+        },
+        {
+          "frame": "Frame01013",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9266582187871811
+        },
+        {
+          "frame": "Frame01018",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9253641957748798
+        },
+        {
+          "frame": "Frame01026",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.8918716155777203
+        },
+        {
+          "frame": "Frame01033",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9566711358258053
+        },
+        {
+          "frame": "Frame01034",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9441184205062906
+        },
+        {
+          "frame": "Frame01037",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.957821604977417
+        },
+        {
+          "frame": "Frame01039",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9668988716607764
+        },
+        {
+          "frame": "Frame01042",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.9690573140749846
+        },
+        {
+          "frame": "Frame01050",
+          "short_hair": true,
+          "rear_subset": false,
+          "hair_iou": 0.05050941720801982
+        }
+      ]
+    }
+  }
+}

@@ -21,10 +21,10 @@ alignment, model failure analysis, and human usability.
 
 > **Current state:** M0 repository foundation, research, typed contracts, a
 > synthetic guidance demo, and automated tests. M1 now has an offline hair-mask
-> experiment verified on synthetic input; real rear-view data and barber review
-> are pending. The live mirror, camera pairing, personalized previews, live
+> experiment and a [210-image model benchmark](docs/experiments/m1-figaro-results.md);
+> labeled rear-view evaluation and barber review are pending. The live mirror, camera pairing, personalized previews, live
 > vision integration, fade analysis, and cutting guidance are
-> **not implemented yet**. No model accuracy or live performance is claimed.
+> **not implemented yet**. No fade-quality accuracy or live performance is claimed.
 
 [Roadmap](docs/roadmap.md) · [Architecture](docs/architecture.md) ·
 [Market research](docs/research/market.md) ·
@@ -71,7 +71,7 @@ weekly availability and recruitment determine the real schedule.
 | Milestone | Deliverable | Evidence required | State |
 | --- | --- | --- | --- |
 | **M0 — Foundation** | Repo, research, contracts, conservative policy, projection, CI | Clean install, typecheck, tests, synthetic demo | Implemented |
-| **M1 — Vision feasibility** | Test hair perception on one fade and one back view | Licensed model/data, failure review, proceed-or-adjust decision | In progress: [offline experiment](docs/experiments/m1-vision-feasibility.md); real data/review pending |
+| **M1 — Vision feasibility** | Test hair perception on one fade and one back view | Licensed model/data, failure review, proceed-or-adjust decision | In progress: [measured baseline](docs/experiments/m1-figaro-results.md); fade labels/review pending |
 | **M2 — Live camera mirror** | Phone-to-screen video, pairing, view selection, recovery | Repeat pairing trials and reliable start/stop on declared devices | Planned |
 | **M3 — Four style previews** | Generate and choose one personalized preview for each supported fade | Four style IDs, clear photo consent, preview-to-style mapping | Planned |
 | **M4 — First guidance slice** | One style and one view; compare hair/fade zones | Expert-checked examples, zone error, uncertainty and failure report | Planned |
@@ -137,7 +137,7 @@ This consumer-camera project does not establish automotive-domain validation.
 | Supported fade styles with validated guidance | **0 of 4 target styles** |
 | Evaluated participants / production users | **0 / 0** |
 | Live pairing, video latency, inference latency | **Not measured** |
-| CV accuracy and accepted coverage | **Not measured** |
+| Offline hair-mask overlap | [210-image public benchmark](docs/experiments/m1-figaro-results.md); no fade-quality or accepted-guidance result |
 | Fade-zone accuracy, advice correctness, and accepted guidance coverage | **Not measured** |
 | Proposed cadence experiment | ~30 FPS video; compare 5/10/15 Hz inference—not achieved results |
 

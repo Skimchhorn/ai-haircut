@@ -12,7 +12,10 @@ import numpy as np
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[3]
-MODEL_SHA256 = "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84"
+MODELS = {
+    "hair": ("hair_segmenter.tflite", "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84", 2),
+    "multiclass": ("selfie_multiclass_256x256.tflite", "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0", 6),
+}
 
 
 def mask_iou(predicted, reference):
@@ -22,6 +25,14 @@ def mask_iou(predicted, reference):
     return float(np.count_nonzero(predicted & reference) / union) if union else None
 
 
+def hair_mask(categories, image_shape, class_count):
+    if categories.shape == (*image_shape, 1):
+        categories = categories[:, :, 0]
+    if categories.shape != image_shape or not np.isin(categories, range(class_count)).all():
+        raise ValueError("Unexpected output shape or category IDs for the selected model")
+    return categories == 1
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     inputs = parser.add_mutually_exclusive_group(required=True)
@@ -29,14 +40,16 @@ def main():
     inputs.add_argument("--smoke", action="store_true", help="Blank synthetic input; no accuracy evidence")
     parser.add_argument("--reference", type=Path, help="Binary hair mask: 0 background, 255 hair")
     parser.add_argument("--run", required=True, help="New private output folder name")
+    parser.add_argument("--model", choices=MODELS, default="hair")
     args = parser.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9_-]+", args.run):
         parser.error("Run name may contain only letters, digits, underscore and hyphen")
     if args.smoke and args.reference:
         parser.error("Synthetic smoke inputs cannot have reference annotations")
-    model_bytes = (ROOT / "data/private/m1/models/hair_segmenter.tflite").read_bytes()
-    if hashlib.sha256(model_bytes).hexdigest() != MODEL_SHA256:
-        parser.error("Model checksum differs from the reviewed HairSegmenter artifact")
+    model_file, checksum, class_count = MODELS[args.model]
+    model_bytes = (ROOT / "data/private/m1/models" / model_file).read_bytes()
+    if hashlib.sha256(model_bytes).hexdigest() != checksum:
+        parser.error("Model checksum differs from the reviewed artifact")
     if args.smoke:
         source = Image.new("RGB", (512, 512), (128, 128, 128))
     else:
@@ -65,17 +78,14 @@ def main():
         result = segmenter.segment(image)
         elapsed_ms = (time.perf_counter() - start) * 1000
         categories = result.category_mask.numpy_view().copy()
-    if categories.shape == (*pixels.shape[:2], 1):
-        categories = categories[:, :, 0]
-    if categories.shape != pixels.shape[:2] or not np.isin(categories, [0, 1]).all():
-        raise ValueError("Unexpected output for the two-class hair model")
-    hair = categories == 1
+    hair = hair_mask(categories, pixels.shape[:2], class_count)
     overlay = pixels.copy()
     overlay[hair] = (pixels[hair] * 0.6 + np.array([0, 180, 255]) * 0.4).astype(np.uint8)
     Image.fromarray(hair.astype(np.uint8) * 255).save(output / "mask.png")
     Image.fromarray(overlay).save(output / "overlay.png")
     report = {
-        "experiment": "M1 hair mask only", "synthetic": args.smoke,
+        "experiment": "M1 hair mask only", "input_mode": "synthetic-blank" if args.smoke else "local-file-unverified",
+        "model": args.model,
         "guidance_enabled": False, "style": None, "view": "unverified",
         "mediapipe": mp.__version__, "python": platform.python_version(),
         "platform": platform.platform(),
