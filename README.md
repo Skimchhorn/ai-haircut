@@ -176,7 +176,6 @@ GPU hosting, or native app is required. [Full decisions and contracts](docs/arch
 
 ## Working agreements
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md).
 Keep raw camera footage, participant identities, and secrets out of Git.
 Credit pretrained models and reused code; only put measured work on a resume.
 A useful, well-evaluated small system is the intended portfolio result.
