@@ -21,8 +21,10 @@ not build previews for styles the camera cannot support.
 | **M6 — Human evaluation** | Test setup and guidance usability; measure errors, recovery, and performance | M5 | Predeclared protocol, consented participants, independent review, before/after evidence, and all failures reported | Reduce claims or guidance detail; do not treat user confidence as correctness |
 | **M7 — Reproducible release** | Clean setup, final report, short demo, architecture walkthrough | M0–M6 | Another person can reproduce checks and review the four-style evidence and limits | Publish a scoped result, including negative findings; no unsupported accuracy claims |
 
-M0 is complete. M1 is in progress: the [offline feasibility experiment](experiments/m1-vision-feasibility.md)
-includes public-image model probes, with target labels and barber review still required. M2–M7 are
+M0 is complete. M1 has a measured segmentation baseline, but its remaining gates
+are [blocked on independently reviewed fade annotations](experiments/m1-data-review.md).
+The [offline feasibility experiment](experiments/m1-vision-feasibility.md)
+includes public-image model probes. M2–M7 are
 planned. A milestone is complete only when its
 acceptance evidence exists; a generated preview or passing synthetic test alone
 does not prove real haircut guidance.

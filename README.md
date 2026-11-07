@@ -71,7 +71,7 @@ weekly availability and recruitment determine the real schedule.
 | Milestone | Deliverable | Evidence required | State |
 | --- | --- | --- | --- |
 | **M0 — Foundation** | Repo, research, contracts, conservative policy, projection, CI | Clean install, typecheck, tests, synthetic demo | Implemented |
-| **M1 — Vision feasibility** | Test hair perception on one fade and one back view | Licensed model/data, failure review, proceed-or-adjust decision | In progress: [measured baseline](docs/experiments/m1-figaro-results.md); fade labels/review pending |
+| **M1 — Vision feasibility** | Test hair perception on one fade and one back view | Licensed model/data, failure review, proceed-or-adjust decision | Baseline measured; [blocked on reviewed fade labels](docs/experiments/m1-data-review.md) |
 | **M2 — Live camera mirror** | Phone-to-screen video, pairing, view selection, recovery | Repeat pairing trials and reliable start/stop on declared devices | Planned |
 | **M3 — Four style previews** | Generate and choose one personalized preview for each supported fade | Four style IDs, clear photo consent, preview-to-style mapping | Planned |
 | **M4 — First guidance slice** | One style and one view; compare hair/fade zones | Expert-checked examples, zone error, uncertainty and failure report | Planned |
